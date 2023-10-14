@@ -1,6 +1,6 @@
-# Backlog del producto
+# Inception Semana 1 y 2
 
-## Listado Historias de usuario
+## Backlog del producto
 
 | Clave de incidencia | Nombre                                      |
 |--------------------|--------------------------------------------|
@@ -12,3 +12,10 @@
 | [HU06](HU06) | Consultar la información detallada de un coleccionista |
 | [HU07](HU07) | Crear un álbum            |
 | [HU08](HU08) | Asociar tracks con un álbum |
+
+## Franja horaria
+| Dia | Horario                                    |
+|--------------------|--------------------------------------------|
+| Lunes |Reunion de dudas del proyecto + 8:30pm-9:00pm           |
+| Martes | 7:00pm-8:00pm|
+| Juevez| 7:00pm-8:00pm|
