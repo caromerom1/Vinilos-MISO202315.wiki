@@ -17,3 +17,16 @@
 
 ### Mockup
 ![Consultar catálogo de álbumes](https://github.com/juanjice29/Vinilos-MISO202315/assets/124220935/d7ff123b-17b0-4a51-95fc-a5770cfb0efe)
+
+### Revisión
+
+| Criterio  | Revisión |
+| ------------- | ------------- |
+| Independiente | |
+| Negociable | |
+| Valioso | |
+| Estimable | |
+| Pequeño | |
+| Testeable | |
+
+
