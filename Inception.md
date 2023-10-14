@@ -14,6 +14,7 @@
 | [HU08](HU08) | Asociar tracks con un álbum |
 
 ## Franja horaria
+
 | Dia | Horario                                    |
 |--------------------|--------------------------------------------|
 | Lunes |Reunion de dudas del proyecto + 8:30pm-9:00pm           |
