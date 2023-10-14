@@ -20,3 +20,5 @@
 | Lunes |Reunion de dudas del proyecto + 7:00pm-8:00pm        |
 | Martes | 7:00pm-8:00pm|
 | Jueves| 7:00pm-8:00pm|
+
+## Evidencia semana 1
