@@ -11,7 +11,7 @@
 | [HU05](HU05) | Consultar listado de coleccionistas               |
 | [HU06](HU06) | Consultar la información detallada de un coleccionista |
 | [HU07](HU07) | Crear un álbum            |
-| [HU08](HU08) | Asociar tracks con un álbum |
+| [HU09](HU09) | Comentar un álbum |
 
 ## Franja horaria
 
