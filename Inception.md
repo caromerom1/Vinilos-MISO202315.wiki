@@ -17,6 +17,6 @@
 
 | Dia | Horario                                    |
 |--------------------|--------------------------------------------|
-| Lunes |Reunion de dudas del proyecto + 8:30pm-9:00pm           |
+| Lunes |Reunion de dudas del proyecto + 7:00pm-8:00pm        |
 | Martes | 7:00pm-8:00pm|
-| Juevez| 7:00pm-8:00pm|
+| Jueves| 7:00pm-8:00pm|
