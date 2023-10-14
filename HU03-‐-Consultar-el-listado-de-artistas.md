@@ -17,7 +17,7 @@
 |8   | La lista de álbumes se muestra de manera correcta en diferentes tamaños de pantalla y orientaciones (horizontal y vertical). |
 
 ### Mockup
-
+<img width="227" alt="Captura de pantalla 2023-10-14 172002" src="https://github.com/juanjice29/Vinilos-MISO202315/assets/124009521/e7c83ce3-2880-402c-8020-36ec3c260a91">
 
 ### Revisión
 
