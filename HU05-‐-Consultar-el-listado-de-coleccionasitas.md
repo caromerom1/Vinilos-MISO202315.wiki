@@ -27,7 +27,8 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 * Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
 * Conectar la capa logica con el backend.
 * Interceptar errores del back end.
-* Implementar diseño resposivo.
+* Lógica para conectar las pantallas entre si.
+* Implementar diseño responsivo.
 
 ### Revisión
 
