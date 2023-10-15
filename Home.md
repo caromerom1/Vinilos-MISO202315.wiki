@@ -1,4 +1,4 @@
-Bienvenidos a la wiki de la aplicación vinilos. El equipo de trabajo esta conformado por los estudiantes:
+Bienvenidos a la wiki de la aplicación **vinilos**. El equipo de trabajo esta conformado por los estudiantes:
 
 * Andrés Felipe Lombo – a.lombo@uniandes.edu.co
 * Camilo Andrés Romero Maldonado – ca.romerom1@uniandes.edu.co
