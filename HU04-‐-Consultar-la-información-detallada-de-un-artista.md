@@ -1,26 +1,26 @@
 ### Descripción
 |  Descripción  |
 | ------------- |
-| Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales.  |
+| Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.  |
 
 ### Criterios de aceptación
 
 | #  | Criterio de aceptación |
 | ------------- | ------------- |
-| 1  | Se debe visualizar la barra de navegación en la parte superior. |
-| 2  | Se debe mostrar correctamente la información del coleccionista seleccionado. |
-| 3  | Lo primero que se debe visualizar es la imagen asociada al coleccionista en caso de tener una asociada. |
-| 4  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta nombre y la segunda con el nombre del coleccionista. |
-| 5  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta teléfono y la segunda con numero telefónico del coleccionista. |
-| 6  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta email y la segunda con el email del coleccionista.  |
-| 7  | Después de la fila del email se debe mostrar un carrusel con los álbumes y canciones favoritas del artista. |
-| 8  | El carrusel con los favortios del coleccionista debe tener dos botones para avanzar y seleccionar entre los diferentes elementos. |
-| 9  | Si se hace click sobre un artista o album dentro del carrusel este me debe llevar al panel de detalle correspondiente. |
-| 10  | Los elementos del listado son lo suficientemente grandes y accesibles para interactuar fácilmente. |
-| 11  | La lista de álbumes se muestra de manera correcta en diferentes tamaños de pantalla y orientaciones (horizontal y vertical). |
+| 1  | Se debe mostrar correctamente la información del artista seleccionado. |
+| 2  | Lo primero que se debe visualizar es la imagen asociada al artista. |
+| 3  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta nombre y la segunda con el nombre del artista o banda. |
+| 4  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta fecha de nacimiento o fecha de creación (para bandas) y la segunda con la fecha de nacimiento o creación del artista o banda. |
+| 5  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta descripción y la segunda con la descripción del artista o banda.  |
+| 6  | En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta albumes y la segunda con la lista de los albumes que posea el artista o banda. |
+|7|En la siguiente fila, se deben visualizar dos columnas, la primera con la etiqueta premios y la segunda con la lista de los premios que posea el artista o banda. |
+|8|Los premios deben estar ordenados de manera ascendente por el año en el que el artista lo recibió.|
+| 9  | Los elementos del listado son lo suficientemente grandes y accesibles para interactuar fácilmente. |
+| 10  | La lista de álbumes se muestra de manera correcta en diferentes tamaños de pantalla y orientaciones (horizontal y vertical). |
 
 ### Mockup
-![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/3154ffff-07c3-48be-817f-c8cefc5e383f)
+<img width="230" alt="Captura de pantalla 2023-10-14 174504" src="https://github.com/juanjice29/Vinilos-MISO202315/assets/124009521/a180957d-b59a-4917-beff-ebfa62af4e21">
+
 ### Revisión
 
 | Criterio  | Revisión |
