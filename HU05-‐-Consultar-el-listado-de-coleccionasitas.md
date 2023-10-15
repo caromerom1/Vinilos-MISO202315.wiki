@@ -1,0 +1,1 @@
+Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese.
