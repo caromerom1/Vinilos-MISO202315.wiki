@@ -4,5 +4,6 @@ Bienvenidos a la wiki de la aplicación vinilos. El equipo de trabajo esta confo
 * Camilo Andrés Romero Maldonado – ca.romerom1@uniandes.edu.co
 * Juan José Montenegro Pulido - jj.montenegro@uniandes.edu.co
 * Juan Manuel Jiménez - jm.jimenezc12@uniandes.edu.co
+### Secciones principales
 
-[inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
+* [Inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
