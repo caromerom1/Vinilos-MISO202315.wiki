@@ -21,6 +21,17 @@
 
 ### Mockup
 ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/3154ffff-07c3-48be-817f-c8cefc5e383f)
+### Tareas Asociadas
+
+* Definir la estructura de datos y como se va a recibir desde la aplicación.
+* Crear y modelar los archivos xml relacionados con esta pantalla.
+* Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
+* Realizar la lógica necesaria para listar elementos.
+* Conectar la capa lógica con el backend.
+* Interceptar errores del back end.
+* Lógica para conectar las pantallas entre si.
+* Implementar diseño responsivo.
+
 ### Revisión
 
 | Criterio  | Revisión |
