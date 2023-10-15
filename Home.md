@@ -5,4 +5,4 @@ Bienvenidos a la wiki de la aplicación vinilos. El equipo de trabajo esta confo
 * Juan José Montenegro Pulido - jj.montenegro@uniandes.edu.co
 * Juan Manuel Jiménez - jm.jimenezc12@uniandes.edu.co
 
-(inception) https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception
+[inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
