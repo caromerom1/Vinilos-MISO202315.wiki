@@ -37,4 +37,4 @@
 * Se unifican las diferentes pantallas del prototipo en la herramienta figma (15 de octubre).
 * Se asignan puntos de historia de usuario y se definen tareas base (15 de octubre).
 * Se registran tareas en github project y se le asigna a un milestone(15 de octubre).
-
+* Se define esperar a la retroalimentación para mejorar las tareas por HU y la distribución(15 de octubre).
