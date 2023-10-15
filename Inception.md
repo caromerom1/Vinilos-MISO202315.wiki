@@ -4,7 +4,7 @@
 
 | Clave de incidencia | Nombre                                      |
 |--------------------|--------------------------------------------|
-| [HU01](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01) |Consultar catálogo de álbumes               |
+| [HU01](HU01 ‐ Consultar catálogo de álbumes) |Consultar catálogo de álbumes               |
 | [HU02](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU02) | Consultar la información detallada de un álbum|
 | [HU03](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03) | Consultar el listado de artistas               |
 | [HU04](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU04) | Consultar la información detallada de un artista |
