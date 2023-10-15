@@ -26,5 +26,14 @@
 * Realizamos la primera reunión el 11 de octubre para presentarnos como equipo.
 * Definimos la franja horaria y el contrato(11 de octubre).
 * Enviamos el contrato por medio de coursera(11 de octubre).
-* ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/8317a0d8-3142-495a-bfc8-517181f043e1)
+* ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/8317a0d8-3142-495a-bfc8-517181f043e1).
+* Realizamos reunión de seguimiento acordada (13 de octubre).
+* Definimos las herramientas de trabajo a utilizar (13 de octubre).
+* Revisamos el material y contenido del proyecto incluyendo el backend (13 de octubre).
+* Distribuimos las historias de usuario a cada uno de los integrantes(13 de octubre).
+* Se resuelven dudas por medio del canal de slack(13 de octubre).
+* ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/a0ae6e83-36f7-436b-b9c8-c597eff2ee1c)
+* ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/d24caa3f-f390-419e-b585-bc20a45fa2b5)
+
+
 
