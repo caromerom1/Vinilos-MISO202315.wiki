@@ -1,1 +1,1 @@
-https://www.figma.com/proto/NxA275phmUcVXUdvExnxiP/Vinyl-Design-kit-sw-aplicaciones-moviles?type=design&node-id=41-4300&t=XezVws31Pmu6dWgV-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=20%3A1901&mode=design
+https://www.figma.com/proto/NxA275phmUcVXUdvExnxiP/Vinyl-Design-kit-sw-aplicaciones-moviles?type=design&node-id=20-1901&t=oYv7Rdxb95rb2A7C-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=20%3A1901
