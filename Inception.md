@@ -3,7 +3,7 @@
 ## Backlog del producto
 
 | Clave de incidencia | Nombre                                      |Puntos de Historia |
-|--------------------|--------------------------------------------|
+|--------------------|--------------------------------------------||
 | [HU01](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01-%E2%80%90-Consultar-cat%C3%A1logo-de-%C3%A1lbumes) |Consultar catálogo de álbumes               ||
 | [HU02](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU02-%E2%80%90-Consultar-informaci%C3%B3n-detallada-de-un-%C3%A1lbum) | Consultar la información detallada de un álbum||
 | [HU03](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03-%E2%80%90-Consultar-el-listado-de-artistas) | Consultar el listado de artistas               ||
