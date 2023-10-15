@@ -34,6 +34,7 @@
 * Se resuelven dudas por medio del canal de slack(13 de octubre).
 * ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/a0ae6e83-36f7-436b-b9c8-c597eff2ee1c)
 * ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/d24caa3f-f390-419e-b585-bc20a45fa2b5)
+* Se unifican las diferentes pantallas del prototipo en la herramienta figma (15 de octubre).
 * Se asignan puntos de historia de usuario y se definen tareas base (15 de octubre).
 * Se registran tareas en github project y se le asigna a un milestone(15 de octubre).
 
