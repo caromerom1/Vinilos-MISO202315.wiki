@@ -22,3 +22,9 @@
 | Jueves| 7:00pm-8:00pm|
 
 ## Evidencia semana 1
+### Bitacora
+* Realizamos la primera reunión el 11 de octubre para presentarnos como equipo.
+* Definimos la franja horaria y el contrato(11 de octubre).
+* Enviamos el contrato por medio de coursera(11 de octubre).
+* ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/8317a0d8-3142-495a-bfc8-517181f043e1)
+
