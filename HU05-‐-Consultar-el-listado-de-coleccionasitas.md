@@ -20,6 +20,15 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 ### Mockup
 ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/ed66ea6c-cb3f-43dc-a98a-a0d29abdd74e)
 
+### Tareas Asociadas
+
+* Definir la estructura de datos y como se va a recibir desde la aplicación.
+* Crear y modelar los archivos xml relacionados con esta pantalla.
+* Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
+* Conectar la capa logica con el backend.
+* Interceptar errores del back end.
+* Implementar diseño resposivo.
+
 ### Revisión
 
 | Criterio  | Revisión |
