@@ -1,8 +1,8 @@
 # Wiki Vinilos
 
-# [Mockup Navegable](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Mockup-Navegable)
+## [Mockup Navegable](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Mockup-Navegable)
 
-# Historias de Usuario
+## Historias de Usuario
 
 [HU01 - Consultar catálogo de álbumes](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01-%E2%80%90-Consultar-cat%C3%A1logo-de-%C3%A1lbumes)
 
@@ -20,10 +20,10 @@
 
 [HU09 - Comentar un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU09-%E2%80%90-Comentar-un-%C3%A1lbum)
 
-# [Inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
+## [Inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
 
-# [Sprint 1](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-1)
+## [Sprint 1](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-1)
 
-# [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
+## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
 
-# [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
+## [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
