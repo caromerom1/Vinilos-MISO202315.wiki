@@ -1,4 +1,4 @@
-# [Wiki Vinilos](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Home)
+# [Wiki Aplicación Vinilos](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Home)
 
 ## [Mockup Navegable](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Mockup-Navegable)
 
