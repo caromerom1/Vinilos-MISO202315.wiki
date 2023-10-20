@@ -1,10 +1,17 @@
 # Historias de usuario
 
-* [HU01 - Consultar catálogo de álbumes](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01-%E2%80%90-Consultar-cat%C3%A1logo-de-%C3%A1lbumes)
-* [HU02 - Consultar la información detallada de un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU02-%E2%80%90-Consultar-informaci%C3%B3n-detallada-de-un-%C3%A1lbum)
-* [HU03 - Consultar el listado de artistas](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03-%E2%80%90-Consultar-el-listado-de-artistas)
-* [HU04 - Consultar la información detallada de un artista](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU04-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-un-artista)
-* [HU05 - Consultar listado de coleccionistas](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas)
-* [HU06 - Consultar la información detallada de un coleccionista](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU06-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
-* [HU07 - Crear un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU07-%E2%80%90-Crear-un-%C3%A1lbum)
-* [HU09 - Comentar un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU09-%E2%80%90-Comentar-un-%C3%A1lbum)
+[HU01 - Consultar catálogo de álbumes](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01-%E2%80%90-Consultar-cat%C3%A1logo-de-%C3%A1lbumes)
+
+[HU02 - Consultar la información detallada de un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU02-%E2%80%90-Consultar-informaci%C3%B3n-detallada-de-un-%C3%A1lbum)
+
+[HU03 - Consultar el listado de artistas](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03-%E2%80%90-Consultar-el-listado-de-artistas)
+
+[HU04 - Consultar la información detallada de un artista](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU04-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-un-artista)
+
+[HU05 - Consultar listado de coleccionistas](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas)
+
+[HU06 - Consultar la información detallada de un coleccionista](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU06-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
+
+[HU07 - Crear un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU07-%E2%80%90-Crear-un-%C3%A1lbum)
+
+[HU09 - Comentar un álbum](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU09-%E2%80%90-Comentar-un-%C3%A1lbum)
