@@ -11,7 +11,7 @@
 | [HU05](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas) | Consultar listado de coleccionistas               |1|
 | [HU06](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU06-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista) | Consultar la información detallada de un coleccionista |1|
 | [HU07](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU07-%E2%80%90-Crear-un-%C3%A1lbum) | Crear un álbum            |1|
-| [HU09](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU09-%E2%80%90-Coentar-un-%C3%A1lbum) | Comentar un álbum |1|
+| [HU09](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU09-%E2%80%90-Comentar-un-%C3%A1lbum) | Comentar un álbum |1|
 
 ## Franja horaria
 
