@@ -1,5 +1,7 @@
 # Wiki Vinilos
 
+# [Mockup Navegable](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Mockup-Navegable)
+
 # Historias de Usuario
 
 [HU01 - Consultar catálogo de álbumes](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU01-%E2%80%90-Consultar-cat%C3%A1logo-de-%C3%A1lbumes)
