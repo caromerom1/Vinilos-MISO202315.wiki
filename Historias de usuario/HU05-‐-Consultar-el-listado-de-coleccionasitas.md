@@ -30,6 +30,10 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 * Lógica para conectar las pantallas entre si.
 * Implementar diseño responsivo.
 
+### Estimación: 3
+![Estimación](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/a437cc32-ef81-4414-93a0-9b9d108b0196)
+
+
 ### Revisión
 
 | Criterio  | Revisión |
