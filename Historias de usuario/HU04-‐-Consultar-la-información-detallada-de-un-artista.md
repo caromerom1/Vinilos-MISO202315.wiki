@@ -31,6 +31,10 @@
 * Lógica para conectar las pantallas entre si.
 * Implementar diseño responsivo.
 
+### Estimación: 3
+![Estimación](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/fca39db7-fc85-43e0-a3ec-190a5f8846eb)
+
+
 ### Revisión
 
 | Criterio  | Revisión |
