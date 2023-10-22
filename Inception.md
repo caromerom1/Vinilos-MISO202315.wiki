@@ -44,3 +44,6 @@
 * Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
 * Realizamos una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/7afcb484-46cf-4c89-a76e-ee4e14b3129a)
+* Decidimos manejar 2 tableros, uno para las historias de usuario y otro para las tareas de cada historia.
+* Asignamos todos los issues a algún milestone.
+* Asignamos las primeras 4 tareas de la HU01 a cada uno de los integrantes del equipo.
