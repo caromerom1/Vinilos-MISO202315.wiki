@@ -22,7 +22,7 @@
 | Jueves| 7:00pm-8:00pm|
 
 ## Evidencia semana 1
-### Bitacora
+### Bitácora
 * Realizamos la primera reunión el 11 de octubre para presentarnos como equipo.
 * Definimos la franja horaria y el contrato(11 de octubre).
 * Enviamos el contrato por medio de coursera(11 de octubre).
@@ -39,6 +39,7 @@
 * Se registran tareas en github project y se le asigna a un milestone(15 de octubre).
 * Se define esperar a la retroalimentación para mejorar las tareas por HU y la distribución(15 de octubre).
 ## Evidencia semana 2
+### Bitácora
 * Realizamos la reunión el 16 de octubre para revisar los temas de desarrollo.
 * Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
 * Realizamos una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
