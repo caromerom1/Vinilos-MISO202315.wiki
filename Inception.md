@@ -38,3 +38,8 @@
 * Se asignan puntos de historia de usuario y se definen tareas base (15 de octubre).
 * Se registran tareas en github project y se le asigna a un milestone(15 de octubre).
 * Se define esperar a la retroalimentación para mejorar las tareas por HU y la distribución(15 de octubre).
+## Evidencia semana 2
+* Realizamos la reunión el 16 de octubre para revisar los temas de desarrollo.
+* Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
+* Realizamos una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/7afcb484-46cf-4c89-a76e-ee4e14b3129a)
