@@ -20,7 +20,7 @@
 
 ### Tareas asociadas
 * Definir la estructura de datos y como se va a recibir desde la aplicación.
-* Crear y modelar los archivos xml relacionados con esta pantalla.
+* Crear y modelar los archivos relacionados con esta pantalla.
 * Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
 * Conectar la capa logica con el backend.
 * Interceptar errores del back end.
