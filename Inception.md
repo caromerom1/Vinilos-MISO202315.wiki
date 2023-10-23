@@ -42,7 +42,7 @@
 ### Bitácora
 * Realizamos la reunión el 16 de octubre para revisar los temas de desarrollo.
 * Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
-* Se realiza reunion de seguimiento el viernes 20 de octubre.
+* Se realiza reunion de seguimiento el lunes 16 de octubre.
 * 
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/4bbc1f35-83c8-46b5-904e-3a39cd068fa1)
 
