@@ -44,7 +44,7 @@
 * Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
 * Se realiza reunion de seguimiento el viernes 20 de octubre.
 * 
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/4bbc1f35-83c8-46b5-904e-3a39cd068fa1)
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/4bbc1f35-83c8-46b5-904e-3a39cd068fa1)
 
 * Realizamos una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/7afcb484-46cf-4c89-a76e-ee4e14b3129a)
