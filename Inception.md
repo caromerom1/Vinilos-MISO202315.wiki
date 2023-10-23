@@ -17,7 +17,7 @@
 
 | Dia | Horario                                    |
 |--------------------|--------------------------------------------|
-| Lunes |Reunion de dudas del proyecto + 7:00pm-8:00pm        |
+| Lunes |Reunión de dudas del proyecto + 7:00pm-8:00pm        |
 | Martes | 7:00pm-8:00pm|
 | Jueves| 7:00pm-8:00pm|
 
@@ -29,7 +29,7 @@
 * ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/8317a0d8-3142-495a-bfc8-517181f043e1).
 * Realizamos reunión de seguimiento acordada (13 de octubre).
 * Definimos las herramientas de trabajo a utilizar (13 de octubre).
-* Revisamos el material y contenido del proyecto incluyendo el backend (13 de octubre).
+* Revisamos el material y contenido del proyecto, incluyendo el backend (13 de octubre).
 * Distribuimos las historias de usuario a cada uno de los integrantes(13 de octubre).
 * Se resuelven dudas por medio del canal de slack(13 de octubre).
 * ![image](https://github.com/juanjice29/Vinilos-MISO202315/assets/123905839/a0ae6e83-36f7-436b-b9c8-c597eff2ee1c)
@@ -42,11 +42,11 @@
 ### Bitácora
 * Realizamos la reunión el 16 de octubre para revisar los temas de desarrollo.
 * Decidimos como equipo reunirnos el jueves a la espera de los comentarios del tutor para nuestra primera entrega.
-* Se realiza reunion de seguimiento el lunes 16 de octubre.
+* Se realiza reunión de seguimiento el viernes 20 de octubre.
 * 
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/4bbc1f35-83c8-46b5-904e-3a39cd068fa1)
 
-* Realizamos una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
+* Se realizó una reunión para puntuar cada historia de usuario, con la metodología de planning poker.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/7afcb484-46cf-4c89-a76e-ee4e14b3129a)
 * Decidimos manejar 2 tableros, uno para las historias de usuario y otro para las tareas de cada historia.
 * Asignamos todos los issues a algún milestone.
