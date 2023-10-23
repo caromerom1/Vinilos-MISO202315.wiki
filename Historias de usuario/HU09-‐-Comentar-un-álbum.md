@@ -34,11 +34,11 @@
 
 | Criterio  | Revisión |
 | ------------- | ------------- |
-| Independiente | |
-| Negociable | |
-| Valioso | |
-| Estimable | |
-| Pequeño | |
-| Testeable | |
+| Independiente | x |
+| Negociable | x |
+| Valioso | x |
+| Estimable | x |
+| Pequeño | x |
+| Testeable | x |
 
 
