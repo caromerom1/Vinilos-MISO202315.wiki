@@ -19,7 +19,7 @@
 ![Comentar un álbum](https://github.com/juanjice29/Vinilos-MISO202315/assets/124220935/d7277965-7482-4586-9190-ec442698f73f)
 
 ### Tareas asocaiadas
-* Crear y modelar los archivos xml relacionados con esta pantalla.
+* Crear y modelar los archivos relacionados con esta pantalla.
 * Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
 * Conectar la capa logica con el backend.
 * Interceptar errores del back end.
