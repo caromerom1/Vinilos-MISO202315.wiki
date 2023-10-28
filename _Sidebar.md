@@ -22,6 +22,8 @@
 
 ## [Inception](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Inception)
 
+## [Retrospectiva Inception](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Retrospectiva-inception)
+
 ## [Sprint 1](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-1)
 
 ## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
