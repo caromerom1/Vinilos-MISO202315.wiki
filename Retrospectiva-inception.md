@@ -1,8 +1,9 @@
 # Retrospectiva inception
+Determinamos utilizar la metodología de starfish para la retrospectiva, en este link se encuentra el tablero mas detallado.https://miro.com/app/board/uXjVNVfdUvg=/
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/835c6624-d872-44e0-8234-acce019a52b1)
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/b9aac747-ce5e-40de-9c73-80f195ae86bb)
 
-https://miro.com/app/board/uXjVNVfdUvg=/
+
 # Bitacora Restrospectiva
 * El equipo se reúne el lunes 23 de Octubre para revisar el contenido a trabajar durante la semana.
 * El jueves 26 de octubre presentamos diferencias creativas en cuanto a la tecnología que se va a trabajar para construir toda la aplicación.
