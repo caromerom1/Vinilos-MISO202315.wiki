@@ -3,7 +3,7 @@ Determinamos utilizar la metodología de starfish para la retrospectiva, en este
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/835c6624-d872-44e0-8234-acce019a52b1)
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/b9aac747-ce5e-40de-9c73-80f195ae86bb)
 
-| Compromisos  | Acciones de mejora |
+| Compromisos                         | Acciones de mejora                          |
 |Aspectos a los cuales se comprometen todos los miembros del equipo. No requieren coordinar acciones sino la mera voluntad de los integrantes para cumplirlos.|Aspectos que el equipo decide mejorar. Para cada aspecto se establecen las acciones que se van a implementar en el siguiente sprint con el fin de lograr la mejora.|
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
