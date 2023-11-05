@@ -54,3 +54,67 @@ Aceptación | Caja Blanca | Lenguajes de especificación.(Kraken) | Validar el c
 </html>
 
 ## 2.4. Distribución de esfuerzo
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/ANDRES~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/ANDRES~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<div style='line-height:20px;margin-right:0px;overflow:hidden;padding-bottom:
+0px;padding-top:0px'></div>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Ingenierio | Funcionalidad | Actividad | Horas Dedicadas por semana | # Sprint | Total Horas
+-- | -- | -- | -- | -- | --
+Andrés Lombo | Se concentrara en   las funcionalidades 1,2 para   el sprint 1 | Desarrollo de pruebas E2E para verificar navegación de   lista de albumes y detalle de albumes funciona | 8 | 1 | 16
+Juan Jiménez | Se concentrara en la   funcionalidades 1,2 para   el sprint 1 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 1 | 16
+Camilo Romero | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Desarrollo de pruebas E2E para verificar navegación de   lista de artistas y detalle de artistas funciona | 8 | 2 | 16
+Juan José Montenegro | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 2 | 16
+Andrés Lombo | Se   concentrará en la funcionalidad 5 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 2 | 8
+Juan   Jiménez | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Desarrollo de pruebas E2E para verificar navegación de   lista de coleccionistas y detalle de coleccionistas funciona | 4 | 3 | 8
+Andrés   Lombo | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
+Camilo   Romero | Se   concentrará en la funcionalidad 7 para el sprint 3 | Desarrollo de pruebas E2E para verificar creación de   álbum | 8 | 3 | 16
+Juan José Montenegro | Se   concentrará en la funcionalidad 8 para el sprint 3 | Desarrollo de pruebas E2E para verificar asociación de   tracks con un álbum | 8 | 3 | 16
+Juan   Jiménez | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
+Andrés   Lombo | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
+
+
+
+</body>
+
+</html>
+
+En resumen las funcionalidades serán trabajadas en el siguiente orden:
+
+**Sprint 1:**
+
+Semana 1: Funcionalidades 1 y 2.
+
+Semana 2: Funcionalidades 1 y 2.
+
+**Sprint 2:**
+
+Semana 3: Funcionalidades 3 y 4.
+
+Semana 4: Funcionalidad 5.
+
+**Sprint 3:**
+
+Semana 5: Funcionalidad 6.
+
+Semana 6: Funcionalidades 7 y 8.
+
