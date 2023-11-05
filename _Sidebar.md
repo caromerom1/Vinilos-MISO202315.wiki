@@ -28,7 +28,7 @@
 
 [Estrategia de pruebas ](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas)
 
-[Arquitectura de la aplicación]()
+[Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Arquitectura-de-la-aplicacion)
 
 ## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
 
