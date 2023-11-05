@@ -9,3 +9,5 @@
 * Solucionamos dudas internas del equipo de trabajo frente al desarrollo (27 de octubre).
 * Se resuelven dudas por medio del canal de slack(27 de octubre).
 * Se actualiza tablero kanban con las tareas que se repartieron por persona.
+
+## Evidencia Semana 4
