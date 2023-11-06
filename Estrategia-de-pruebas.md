@@ -119,11 +119,12 @@ Semana 5: Funcionalidad 6.
 Semana 6: Funcionalidades 7 y 8.
 
 ## 4. Resultados
-Resultado de prueba unitaria sobre los repositorys, se prueba que se pueda alimentar desde una fuente de datos falsa.
+* Resultado de prueba unitaria sobre los repositorys, se prueba que se pueda alimentar desde una fuente de datos falsa.
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/85f56f70-6941-4591-b55f-67977f583857)
-Resultado sobre los test de navegabilidad
+https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-%20NetworkVinylsRepositoryTest.html
+* Resultado sobre los test de navegabilidad
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/f4411d73-30c2-4eac-a22b-8df05954ae81)
-
+https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-%20VinylsScreenNavigationTest.html
 
 ## 5. Funcionalidades y escenarios de prueba
 **Crear un álbum:**
