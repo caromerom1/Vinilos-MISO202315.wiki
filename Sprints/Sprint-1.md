@@ -11,3 +11,10 @@
 * Se actualiza tablero kanban con las tareas que se repartieron por persona.
 
 ## Evidencia Semana 4
+### Bitácora
+* Nos reunimos durante la franja horaria definida.
+* Se repartieron las tareas, dividiendo historias de usuario y plan de pruebas.
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/3f7cff92-48ea-4631-8a42-6adbefa7bdfa)
+* Solucionamos dudas internas frente al desarrollo y la implementación del plan de pruebas.
+* Se actualiza tablero kanban con las tareas que se repartieron por persona.
+* 
