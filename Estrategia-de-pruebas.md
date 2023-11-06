@@ -118,3 +118,18 @@ Semana 5: Funcionalidad 6.
 
 Semana 6: Funcionalidades 7 y 8.
 
+## 4. Resultados
+
+## 5. Funcionalidades y escenarios de prueba
+**Crear un álbum:**
+
+* Como invitado quiero crear un álbum con decripción, nombre y género vacío.
+* Como invitado quiero crear un álbum con descripción vacía.
+* Como invitado quiero crear un álbum con un nombre que ya exista.
+* Como invitado quiero crear un álbum con una fecha mayor a la actual.
+* Como invitado quiero llenar los campos de descripción, nombre y género, seleccionar el botón de cancelar, volver a crear y darle crear.
+* Como coleccionista quiero crear un álbum con decripción, nombre y género vacío.
+* Como coleccionista quiero crear un álbum con descripción vacía.
+* Como coleccionista quiero crear un álbum con un nombre que ya exista.
+* Como coleccionista quiero crear un álbum con una fecha mayor a la actual.
+* Como coleccionista quiero llenar los campos de descripción, nombre y género, seleccionar el botón de cancelar, volver a crear y darle crear.
