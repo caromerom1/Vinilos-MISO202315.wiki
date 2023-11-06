@@ -129,6 +129,12 @@ https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-
 https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-%20VinylsScreenNavigationTest.html
 
 ## 5. Funcionalidades y escenarios de prueba
+**Listar álbumes:**
+* Ingresar a la aplicación, hacer click sobre botón coleccionista para ver la lista de los álbumes.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista para ver la lista de los álbumes y al hacer click en un álbum ver su detalle.
+* Ingresar a la aplicación, hacer click sobre botón invitado para ver la lista de los álbumes.
+* Ingresar a la aplicación, hacer click sobre botón invitado para ver la lista de los álbumes y al hacer click en un álbum ver su detalle.
+
 **Crear un álbum:**
 
 * Como invitado quiero crear un álbum con decripción, nombre y género vacío.
