@@ -45,8 +45,8 @@ Vinilos es una aplicación para personas que quieran consultar información en g
 
 Nivel | Tipo | Técnica | Objetivo
 -- | -- | -- | --
-Integración | Funcionales, Caja blanca, Positivas, E2E | Apis de automatización (Por definir) | Definir e implementar una prueba de extremo a extremo
-Unitarias | Funcionales, Caja blanca, Positivas | Pruebas de cobertura de código.(Por definir) | Identificar cual es la cobertura actual del código
+Integración | Funcionales, Caja blanca, Positivas, E2E | Apis de automatización (Kraken, uiautomator) | Definir e implementar una prueba de extremo a extremo
+Unitarias | Funcionales, Caja blanca, Positivas | Pruebas de cobertura de código.(Kotlin) | Identificar el correcto funcionamiento de un bloque de codigo , específicamente sobre los repositorys y viemodels
 Aceptación | Caja Blanca | Lenguajes de especificación.(Kraken) | Validar el comportamiento y rendimiento del sistema en su conjunto
 
 </div></b><!--EndFragment-->
