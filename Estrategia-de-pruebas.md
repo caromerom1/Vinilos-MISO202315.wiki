@@ -27,7 +27,7 @@ Vinilos es una aplicación para personas que quieran consultar información en g
 ## 1.7. Modelo de datos
 ![ConceptualModel](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/4fa4fa3c-2000-4713-b995-ecea6690701c)
 ## 1.8. Modelo de GUI
-
+![Diagrama sin título (1)](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/6a333c41-1aef-4e4a-afbe-180cd0d0c581)
 # 2. Contexto de la estrategia de pruebas
 ## 2.1. Objetivos
 * Garantizar la conectividad entre componentes: Identificar los problemas que se presentan cuando varios componentes interactúan.
