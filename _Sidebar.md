@@ -30,6 +30,8 @@
 
 [Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Arquitectura-de-la-aplicacion)
 
+[Flujo de trabajo](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Flujo-de-trabajo)
+
 ## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
 
 ## [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
