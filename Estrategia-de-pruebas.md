@@ -133,3 +133,18 @@ Semana 6: Funcionalidades 7 y 8.
 * Como coleccionista quiero crear un álbum con un nombre que ya exista.
 * Como coleccionista quiero crear un álbum con una fecha mayor a la actual.
 * Como coleccionista quiero llenar los campos de descripción, nombre y género, seleccionar el botón de cancelar, volver a crear y darle crear.
+
+**Comentar un álbum:**
+
+* Como invitado quiero comentar el álbum con caracteres especiales.
+* Como invitado quiero comentar el álbum con el campo vacío.
+* Como invitado quiero comentar el álbum con mas de 200 caracteres.
+* Como invitado quiero comentar el álbum con 1 caracter.
+* Como invitado quiero comentar el álbum con palabras mayúsculas.
+* Como invitado quiero comentar el álbum con mezcla de números, caracteres especiales y letras.
+* Como coleccionista quiero comentar el álbum con caracteres especiales.
+* Como coleccionista quiero comentar el álbum con el campo vacío.
+* Como coleccionista quiero comentar el álbum con mas de 200 caracteres.
+* Como coleccionista quiero comentar el álbum con 1 caracter.
+* Como coleccionista quiero comentar el álbum con palabras mayúsculas.
+* Como coleccionista quiero comentar el álbum con mezcla de números, caracteres especiales y letras.
