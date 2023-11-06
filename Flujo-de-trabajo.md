@@ -8,9 +8,9 @@
 
 | Nombre rama                      | Propósito                                                                                             |
 |----------------------------------|-------------------------------------------------------------------------------------------------------|
-| main                             | Rama que tendrá todos los desarrollos de las funcionalidades correspondientes a las semanas 1 y 2 cuando todas las funcionalidades estén desarrolladas y mezcladas en la rama `develop` |
-| develop                          | Rama creada a partir de la rama `main` sobre la que se subirá el desarrollo de las funcionalidades correspondientes a las semanas 1 y 2 a través de sub ramas creadas a partir de esta que se mezclarán mediante Pull Requests que serán revisados por el otro compañero |
-| (feat/feature)/\<nombre-de-funcionalidad\> | Ramas creadas a partir de la rama `develop` las cuales contendrán cada funcionalidad a desarrollar de las semanas 1 y 2 que requerirán que otro compañero apruebe el pull request para ser mezcladas con la rama `develop`. |
+| main                             | Rama que tendrá todos los desarrollos de las funcionalidades correspondientes a las semanas 3 y 4 cuando todas las funcionalidades estén desarrolladas y mezcladas en la rama `develop` |
+| develop                          | Rama creada a partir de la rama `main` sobre la que se subirá el desarrollo de las funcionalidades correspondientes a las semanas 3 y 4 a través de sub ramas creadas a partir de esta que se mezclarán mediante Pull Requests que serán revisados por el otro compañero |
+| (feat/feature)/\<nombre-de-funcionalidad\> | Ramas creadas a partir de la rama `develop` las cuales contendrán cada funcionalidad a desarrollar de las semanas 3 y 4 que requerirán que otro compañero apruebe el pull request para ser mezcladas con la rama `develop`. |
 
 # Acuerdos
 
