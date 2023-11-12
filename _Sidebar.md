@@ -33,5 +33,6 @@
 [Flujo de trabajo](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Flujo-de-trabajo)
 
 ## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
+[Restrospectiva iteracion 1](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Retrospectiva-iteraci%C3%B3n-1)
 [Burn down chart](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Burn-down-chart)
 ## [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
