@@ -4,6 +4,7 @@
 
 * Se realiza reunión de inicio de semana.
 * Con el equipo decidimos esperar la retroalimentación del primer sprint.
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3be48044-f446-4d2f-a681-da39a2616b93)
 * En base a la retroalimentación determinamos que nuestro punto debil fueron las pruebas e2e y de ui.
 * Nos comprometemos a investigar con tutores y documentación como podemos implementar mejor el service adapter y las pruebas.
 * Nos reunimos con un tutor para validar el funcionamiento correcto de un service adapter.
