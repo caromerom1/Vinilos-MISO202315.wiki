@@ -4,7 +4,7 @@
 
 ### Estimación de esfuerzo.
 
-La linea ideal es completar el sprint 1 en dos semanas de trabajo, estimando que cada integrante cumpla 5 horas de trabajo independiente por semana, esto multiplicado por los 4 integrantes que somos nos da un total de 20 horas de trabajo semanales, como cada sprint dura 2 semanas la trayectoria del esfuerzo comenzaria en 40 horas.
+La linea ideal es completar el sprint 1 o cada sprint en dos semanas de trabajo, idealmente cada integrante cumple 5 horas de trabajo dedicadas al proyecto de manera independiente por semana, esto multiplicado por los 4 integrantes que somos nos da un total de 20 horas de trabajo semanales, como cada sprint dura 2 semanas lo que nos da como resultado una trayectoria del esfuerzo que comienza en 40 horas.
 
 * Semana 1 40 horas de trabajo.
 * Semana 2 20 horas de trabajo.
