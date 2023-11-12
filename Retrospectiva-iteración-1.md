@@ -9,7 +9,24 @@ La linea ideal es completar el sprint 1 o cada sprint en dos semanas de trabajo,
 * Semana 1 40 horas de trabajo.
 * Semana 2 20 horas de trabajo.
 
-Como cada integrante maneja sus tiempos y los distribuye de manera diferente , decidimos hacer seguimiento semanal y no diario. En la siguiente tabla se muestra el resumen del seguimiento a las horas que se necesitaron para finalizar cada tarea.
+Como cada integrante maneja sus tiempos y los distribuye de manera diferente , decidimos hacer seguimiento semanal y no diario. En la siguiente tabla se muestra el resumen del seguimiento **ideal** para el sprint 1 en base a las horas requeridas para completar cada tarea relacionadas con las HU.
+
+  | Semana 1 | Semana 2 | Horas totales
+-- | -- | -- | --
+HU01-T1 | 2 | 2 | 4
+HU01-T2 | 2 | 2 | 4
+HU01-T3 | 2 | 2 | 4
+HU01-T4 | 2 | 2 | 4
+HU01-T5 | 1 | 2 | 3
+HU01-T6 | 1 | 2 | 3
+HU01-T1 | 1 | 1 | 2
+HU02-T2 | 1 | 1 | 2
+HU02-T3 | 1 | 1 | 2
+HU02-T4 | 1 | 1 | 2
+HU02-T5 | 1 | 2 | 3
+HU02-T6 | 1 | 2 | 3
+Ejecutar plan de pruebas | 2 | 2 | 4
+  |   |   | 40
 
 
 
