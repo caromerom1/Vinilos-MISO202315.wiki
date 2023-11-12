@@ -1,0 +1,1 @@
+Retrospectiva iteración 1
