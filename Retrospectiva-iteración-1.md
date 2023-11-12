@@ -10,4 +10,5 @@
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/219240b7-3324-4b01-8533-87cb4b23187d)
 * Se realiza la coevaluación y autoevaluación.
 * Se realiza una reunión para realizar el texto correspondiente a la reflexión del sprint 1.
+* Se realiza el burn down chart.
 * Asignamos nuevas tareas en el project de github.
