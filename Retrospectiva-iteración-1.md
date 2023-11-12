@@ -1,1 +1,3 @@
-Retrospectiva iteración 1
+# Retrospectiva iteración 1
+
+## Bitacora
