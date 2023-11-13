@@ -79,19 +79,19 @@ href="file:///C:/Users/ANDRES~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 
 
 
-Ingenierio | Funcionalidad | Actividad | Horas Dedicadas por semana | # Sprint | Total Horas
--- | -- | -- | -- | -- | --
-Andrés Lombo | Se concentrara en   las funcionalidades 1,2 para   el sprint 1 | Desarrollo de pruebas E2E para verificar navegación de   lista de albumes y detalle de albumes funciona | 8 | 1 | 16
-Juan Jiménez | Se concentrara en la   funcionalidades 1,2 para   el sprint 1 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 1 | 16
-Camilo Romero | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Desarrollo de pruebas E2E para verificar navegación de   lista de artistas y detalle de artistas funciona | 8 | 2 | 16
-Juan José Montenegro | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 2 | 16
-Andrés Lombo | Se   concentrará en la funcionalidad 5 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 2 | 8
-Juan   Jiménez | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Desarrollo de pruebas E2E para verificar navegación de   lista de coleccionistas y detalle de coleccionistas funciona | 4 | 3 | 8
-Andrés   Lombo | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
-Camilo   Romero | Se   concentrará en la funcionalidad 7 para el sprint 3 | Desarrollo de pruebas E2E para verificar creación de   álbum | 8 | 3 | 16
-Juan José Montenegro | Se   concentrará en la funcionalidad 8 para el sprint 3 | Desarrollo de pruebas E2E para verificar asociación de   tracks con un álbum | 8 | 3 | 16
-Juan   Jiménez | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
-Andrés   Lombo | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8
+Ingenierio | Funcionalidad | Actividad | Horas Dedicadas por semana | # Sprint | Total Horas |Estado |
+-- | -- | -- | -- | -- | -- |--
+Andrés Lombo | Se concentrara en   las funcionalidades 1,2 para   el sprint 1 | Desarrollo de pruebas E2E para verificar navegación de   lista de albumes y detalle de albumes funciona | 8 | 1 | 16 | Corrigiendo
+Juan Jiménez | Se concentrara en la   funcionalidades 1,2 para   el sprint 1 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 1 | 16 | Corrigiendo
+Camilo Romero | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Desarrollo de pruebas E2E para verificar navegación de   lista de artistas y detalle de artistas funciona | 8 | 2 | 16 | En curso
+Juan José Montenegro | Se   concentrará en las funcionalidades 3,4 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 8 | 2 | 16 | En curso
+Andrés Lombo | Se   concentrará en la funcionalidad 5 para el sprint 2 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 2 | 8 | En curso
+Juan   Jiménez | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Desarrollo de pruebas E2E para verificar navegación de   lista de coleccionistas y detalle de coleccionistas funciona | 4 | 3 | 8 | Sin iniciar
+Andrés   Lombo | Se   concentrará en la funcionalidad 5 y 6 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8 | Sin iniciar
+Camilo   Romero | Se   concentrará en la funcionalidad 7 para el sprint 3 | Desarrollo de pruebas E2E para verificar creación de   álbum | 8 | 3 | 16 | Sin iniciar
+Juan José Montenegro | Se   concentrará en la funcionalidad 8 para el sprint 3 | Desarrollo de pruebas E2E para verificar asociación de   tracks con un álbum | 8 | 3 | 16 | Sin iniciar
+Juan   Jiménez | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8 | Sin iniciar
+Andrés   Lombo | Se   concentrará en la funcionalidad 8 para el sprint 3 | Pruebas de navegación para corroborar que muestren la   información correcta | 4 | 3 | 8 | Sin iniciar
 
 
 
@@ -122,11 +122,19 @@ Semana 6: Funcionalidades 7 y 8.
 ## 4. Resultados
 Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde los paquetes androidTest y test.
 
-* Resultado de prueba unitaria sobre los repositorys, se prueba que se pueda alimentar desde una fuente de datos falsa.
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/85f56f70-6941-4591-b55f-67977f583857)
-https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-%20NetworkVinylsRepositoryTest.html
-* Resultado sobre los test de navegabilidad
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/f4411d73-30c2-4eac-a22b-8df05954ae81)
-https://github.com/caromerom1/Vinilos-MISO202315/blob/develop/Test%20Results%20-%20VinylsScreenNavigationTest.html
+
 
 ## 5. Funcionalidades y escenarios de prueba
+
+**Listar artistas:**
+* Ingresar a la aplicación, hacer click sobre botón coleccionista para ver la lista de los artistas.
+* Ingresar a la aplicación, hacer click sobre botón invitado para ver la lista de los artistas.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, hacer click al botón de menú y finalmente hacer click al botón artistas. Al encontrar la lista de artistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un cantante y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
+* Ingresar a la aplicación, hacer click sobre botón invitado, hacer click al botón de menú y finalmente hacer click al botón artistas. Al encontrar la lista de artistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un cantante y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, acceder al detalle de un álbum, dar click sobre el botón de menú, acceder a la lista de artistas, verificar que cada artista tenga su nombre e imagen asociados. Dar click sobre un artista para ver su detalle, dar click sobre el botón de menú y verificar que se encuentren ordenados con su imagen y nombre respectivo.
+* Ingresar a la aplicación, hacer click sobre botón invitado, acceder al detalle de un álbum, dar click sobre el botón de menú, acceder a la lista de artistas, verificar que cada artista tenga su nombre e imagen asociados. Dar click sobre un artista para ver su detalle, dar click sobre el botón de menú y verificar que se encuentren ordenados con su imagen y nombre respectivo.
+
+**Consultar la información detallada de un artista:**
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle.
+* Ingresar a la aplicación, hacer click sobre botón invitado, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle.
+* 
