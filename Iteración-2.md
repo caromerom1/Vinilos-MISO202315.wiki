@@ -69,7 +69,8 @@ En general el equipo se desempeño bien y funciono de manera muy autónoma, cons
 | [HU03](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03-%E2%80%90-Consultar-el-listado-de-artistas) | Consultar el listado de artistas               |3|
 | [HU04](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU04-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-un-artista) | Consultar la información detallada de un artista |3|
 | [HU05](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas) | Consultar listado de coleccionistas               |3|
-
+### Estrategia de pruebas iteración 2
+https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteraci%C3%B3n-2
 ## Bitácora
 
 * Se realiza reunión de inicio de semana.
