@@ -24,12 +24,10 @@
 ### Tareas Asociadas
 
 * Definir la estructura de datos y como se va a recibir desde la aplicación.
-* Crear y modelar los archivos relacionados con esta pantalla.
-* Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
-* Conectar la capa logica con el backend.
+* Crear los composables para la pantalla.
+* Crear viewmodel y repositorys.
 * Interceptar errores del back end.
 * Lógica para conectar las pantallas entre si.
-* Implementar diseño responsivo.
 
 ### Estimación: 3
 ![Estimación](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/fca39db7-fc85-43e0-a3ec-190a5f8846eb)
