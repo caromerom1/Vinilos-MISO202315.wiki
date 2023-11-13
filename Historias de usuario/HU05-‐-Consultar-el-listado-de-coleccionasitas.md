@@ -23,12 +23,10 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 ### Tareas Asociadas
 
 * Definir la estructura de datos y como se va a recibir desde la aplicación.
-* Crear y modelar los archivos relacionados con esta pantalla.
-* Relacionar los campos y botones de la pantalla con el codigo logico de la aplicacion.
-* Conectar la capa logica con el backend.
+* Crear los composables para la pantalla.
+* Crear viewmodel y repositorys.
 * Interceptar errores del back end.
 * Lógica para conectar las pantallas entre si.
-* Implementar diseño responsivo.
 
 ### Estimación: 3
 ![Estimación](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/a437cc32-ef81-4414-93a0-9b9d108b0196)
