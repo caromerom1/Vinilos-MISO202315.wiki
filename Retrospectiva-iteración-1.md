@@ -27,8 +27,6 @@ HU02-T6 |   |   |   |   |   |   |   |   |   |   |   |   | 2 | 2
 Ejecutar plan   de pruebas |   |   |   |   |   |   |   |   |   |   |   | 4 | 4
 Total Horas diarias | 2 | 5 | 5 | 5 | 5 | 5 | 3 | 2 | 4 | 4 | 6 | 4 | 6 | 56
 
-
-
 **Grafico real de horas requeridas para completar cada tarea diariamente**
 
   | Dia 1 | Dia 2 | Dia 3 | Dia 4 | Dia 5 | Dia 6 | Dia 7 | Dia 8 | Dia 10 | Dia 11 | Dia 12 | Dia 13 | Dia 14 | Total horas por tarea
