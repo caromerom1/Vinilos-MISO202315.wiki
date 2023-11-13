@@ -45,6 +45,12 @@ HU02-T5 |   |   |   |   |   |   |   |   |   |   | 2 | 3 |   | 5
 HU02-T6 |   |   |   |   |   |   |   |   |   |   |   |   | 5 | 5
 Ejecutar plan   de pruebas |   |   |   |   |   |   |   |   |   |   |   |  | 4| 4|
 Total Horas diarias | 1 | 2 | 2 | 2 | 2 | 2 | 1 | 3 | 7 | 8 | 9 | 8 | 9 | 56
+### Burndown Chart
+
+Con los datos recopilados anteriormente podemos graficar el burndownchart
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/81b643a9-c05f-4160-95a4-ea62fa233fad)
+
+
 
 ## Bitácora
 
