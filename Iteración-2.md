@@ -61,6 +61,15 @@ En general el equipo se desempeño bien y funciono de manera muy autónoma, cons
 | Toda decisión o duda que tenga cada miembro del equipo, debe ser socializada en el equipo.  | No asumir o dar por sentada una decisión sin ser compartida con los compañeros.  |
 | Seguir asegurando siempre la alta calidad del software que se entrega  | Elegir a un compañero que coordine a los miembros para que el trabajo sea mas ordenado.  |
 | Comunicarse claramente por los medios establecidos | Poner el tiempo real de uso para resolver una tarea, este tiempo real se debe registrar en el tablero de planeación. |
+
+### Historias de usuario sprint 2
+
+| Clave de incidencia | Nombre                                      |Puntos de Historia |
+|--------------------|--------------------------------------------|---------------------|
+| [HU03](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU03-%E2%80%90-Consultar-el-listado-de-artistas) | Consultar el listado de artistas               |3|
+| [HU04](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU04-%E2%80%90-Consultar-la-informaci%C3%B3n-detallada-de-un-artista) | Consultar la información detallada de un artista |1|
+| [HU05](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas) | Consultar listado de coleccionistas               |1|
+
 ## Bitácora
 
 * Se realiza reunión de inicio de semana.
