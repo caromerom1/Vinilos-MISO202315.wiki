@@ -135,6 +135,15 @@ Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde 
 * Ingresar a la aplicación, hacer click sobre botón invitado, acceder al detalle de un álbum, dar click sobre el botón de menú, acceder a la lista de artistas, verificar que cada artista tenga su nombre e imagen asociados. Dar click sobre un artista para ver su detalle, dar click sobre el botón de menú y verificar que se encuentren ordenados con su imagen y nombre respectivo.
 
 **Consultar la información detallada de un artista:**
-* Ingresar a la aplicación, hacer click sobre botón coleccionista, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, dar click al botón de menú para ver la lista de los artistas y hacer click en un artista para ver su detalle.
 * Ingresar a la aplicación, hacer click sobre botón invitado, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle.
-* 
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle. Comprobar que liste su nombre, fecha de nacimiento, descripción, lista de álbumes y premios correctamente.
+* Ingresar a la aplicación, hacer click sobre botón invitado, dar click al botón de menú para ver la lista de los artistas y al hacer click en un artista para ver su detalle. Comprobar que liste su nombre, fecha de nacimiento, descripción, lista de álbumes y premios correctamente.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, hacer click en un álbum para ver su detalle. Dar click al botón de devolverse, dar click al botón de menú, acceder a la lista de los artistas, dar click a un artista para ver su detalle y comprobar que liste su nombre, fecha de nacimiento, descripción, lista de álbumes y premios correctamente.
+* Ingresar a la aplicación, hacer click sobre botón invitado, hacer click en un álbum para ver su detalle. Dar click al botón de devolverse, dar click al botón de menú, acceder a la lista de los artistas, dar click a un artista para ver su detalle y comprobar que liste su nombre, fecha de nacimiento, descripción, lista de álbumes y premios correctamente.
+
+**Listar coleccionistas:**
+* Ingresar a la aplicación, hacer click sobre botón coleccionista para ver la lista de los coleccionistas.
+* Ingresar a la aplicación, hacer click sobre botón invitado para ver la lista de los coleccionistas.
+* Ingresar a la aplicación, hacer click sobre botón coleccionista, hacer click al botón de menú y finalmente hacer click al botón coleccionistas. Al encontrar la lista de coleccionistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un coleccionista y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
+* Ingresar a la aplicación, hacer click sobre botón invitado, hacer click al botón de menú y finalmente hacer click al botón coleccionistas. Al encontrar la lista de coleccionistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un coleccionista y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
