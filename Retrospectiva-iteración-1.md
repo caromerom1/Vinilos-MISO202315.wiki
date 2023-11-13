@@ -30,28 +30,25 @@ Total Horas diarias | 2 | 5 | 5 | 5 | 5 | 5 | 3 | 2 | 4 | 4 | 6 | 4 | 6 | 56
 
 
 
-**Grafico real de horas requeridas para completar cada tarea semanalmente**
-  | Semana 1 | Semana 2 | Horas totales
--- | -- | -- | --
-HU01-T1 | 1 | 4 | 5
-HU01-T2 | 1 | 4 | 5
-HU01-T3 | 1 | 4 | 5
-HU01-T4 | 1 | 4 | 5
-HU01-T5 | 1 | 4 | 5
-HU01-T6 | 1 | 4 | 5
-HU01-T1 | 1 | 2 | 3
-HU02-T2 | 1 | 2 | 3
-HU02-T3 | 1 | 2 | 3
-HU02-T4 | 1 | 2 | 3
-HU02-T5 | 1 | 3 | 4
-HU02-T6 | 1 | 3 | 4
-Ejecutar plan de pruebas | 2 | 2 | 4
-  |   |   | 54
+**Grafico real de horas requeridas para completar cada tarea diariamente**
 
-
-
-
-
+  | Dia 1 | Dia 2 | Dia 3 | Dia 4 | Dia 5 | Dia 6 | Dia 7 | Dia 8 | Dia 10 | Dia 11 | Dia 12 | Dia 13 | Dia 14 | Total horas por tarea
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+HU01-T1 | 1 | 1 |   |   |   |   |   |   |   |   |   |   |   | 2
+HU01-T2 |   | 1 | 1 |   |   |   |   |   |   |   |   |   |   | 2
+HU01-T3 |   |   | 1 | 1 |   |   |   |   |   |   |   |   |   | 2
+HU01-T4 |   |   |   | 1 | 1 |   |   |   |   |   |   |   |   | 2
+HU01-T5 |   |   |   |   | 1 | 1 |   |   |   |   |   |   |   | 2
+HU01-T6 |   |   |   |   |   | 1 | 1 |   |   |   |   |   |   | 2
+HU01-T1 |   |   |   |   |   |   |   | 3 | 3 |   |   |   |   | 6
+HU02-T2 |   |   |   |   |   |   |   |   | 3 | 3 |   |   |   | 6
+HU02-T3 |   |   |   |   |   |   |   |   |   | 5 | 5 |   |   | 10
+HU02-T4 |   |   |   |   |   |   |   |   |   |   | 2 | 5 |   | 7
+HU02-T5 |   |   |   |   |   |   |   |   |   |   | 2 | 2 |   | 4
+HU02-T6 |   |   |   |   |   |   |   |   |   |   |   |   | 5 | 5
+Ejecutar   plan de pruebas |   |   |   |   |   |   |   |   |   |   |   |   | 4 | 4
+  |   |   |   |   |   |   |   |   |   |   |   |   |   | 0
+Total Horas diarias | 1 | 2 | 2 | 2 | 2 | 2 | 1 | 3 | 6 | 8 | 9 | 7 | 9 | 54
 
 ## Bitácora
 
