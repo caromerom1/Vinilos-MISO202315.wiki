@@ -54,6 +54,13 @@ Con los datos recopilados anteriormente podemos graficar el burndownchart el cua
 ### Texto retrospectivo.
 En general el equipo se desempeño bien y funciono de manera muy autónoma, consideramos que hicimos un buen trabajo en términos de arquitectura e implementación de las historias de usuario, también nos esmeramos mucho en aprender la tecnología de jetpack compose. Uno de nuestros puntos débiles fue no seguir las instrucciones de manera estricta por ejemplo al implementar el service adapter optamos por otra opción. También haciendo esta retrospectiva nos dimos cuenta que nos falto llevar mejor el seguimiento de las horas reales que gastamos al completar cada tarea. Para este burndown chart tuvimos que hacer memoria del tiempo que invertimos en cada tarea, es por eso que a partir de este sprint vamos a empezar a registrar cuanto tiempo real gastamos al cerrar los issues. También tuvimos que generar un tablero ideal de trabajo para construir el burndown chart , ya que esto no lo teníamos en el inception 1.En general no hubieron inconvenientes con el equipo de trabajo y cada uno gestiono sus tareas de manera exitosa.
 
+### Ceremonia Sprint 2
+
+| **Compromisos** :   Aspectos a los cuales se comprometen todos los miembros del equipo. No requieren coordinar acciones sino la mera voluntad de los integrantes para cumplirlos.|  **Acciones de mejora** : Aspectos que el equipo decide mejorar. Para cada aspecto se establecen las acciones que se van a implementar en el siguiente sprint con el fin de lograr la mejora.|
+| ------------- | ------------- |
+| Toda decisión o duda que tenga cada miembro del equipo, debe ser socializada en el equipo.  | No asumir o dar por sentada una decisión sin ser compartida con los compañeros.  |
+| Seguir asegurando siempre la alta calidad del software que se entrega  | Elegir a un compañero que coordine a los miembros para que el trabajo sea mas ordenado.  |
+| Comunicarse claramente por los medios establecidos | Poner el tiempo real de uso para resolver una tarea, este tiempo real se debe registrar en el tablero de planeación. |
 ## Bitácora
 
 * Se realiza reunión de inicio de semana.
