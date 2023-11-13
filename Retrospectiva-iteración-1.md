@@ -51,7 +51,8 @@ Con los datos recopilados anteriormente podemos graficar el burndownchart el cua
 
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/81b643a9-c05f-4160-95a4-ea62fa233fad)
 
-
+### Texto retrospectivo.
+En general el equipo se desempeño bien y funciono de manera muy autónoma, consideramos que hicimos un buen trabajo en términos de arquitectura e implementación de las historias de usuario, también nos esmeramos mucho en aprender la tecnología de jetpack compose. Uno de nuestros puntos débiles fue no seguir las instrucciones de manera estricta por ejemplo al implementar el service adapter optamos por otra opción. También haciendo esta retrospectiva nos dimos cuenta que nos falto llevar mejor el seguimiento de las horas reales que gastamos al completar cada tarea. Lo cual a partir de este sprint vamos a empezar a realizar. También tuvimos que generar un tablero ideal de trabajo para construir el burndown chart , ya que esto no lo teníamos en el inception 1.En general no hubieron inconvenientes con el equipo de trabajo y cada uno gestiono sus tareas de manera exitosa.
 
 ## Bitácora
 
