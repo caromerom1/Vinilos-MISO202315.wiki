@@ -36,7 +36,7 @@
 
 [Retrospectiva Sprint 1](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Iteraci%C3%B3n-2)
 
-[Diseño y construcción](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Dise%C3%B1o-y-construcci%C3%B3n)
+[Arquitectura y diseño de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Dise%C3%B1o-y-construcci%C3%B3n)
 
 [Estrategia de pruebas](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteraci%C3%B3n-2)
 
