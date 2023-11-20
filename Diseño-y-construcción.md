@@ -1,4 +1,4 @@
-##Uso de microoptimizaciones
+## Uso de microoptimizaciones
 
 ## Evidencia de buenas practicas de consumo de memoria
 Para el catching de las imagenes utilizamos las bibliotecas que nos ofrece coil-kt .
