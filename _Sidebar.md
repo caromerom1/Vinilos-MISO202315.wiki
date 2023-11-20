@@ -34,7 +34,7 @@
 
 ## [Sprint 2](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-2)
 
-[Iteración 2](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Iteraci%C3%B3n-2)
+[Retrospectiva Sprint 1](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Iteraci%C3%B3n-2)
 
 [Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Arquitectura-de-la-aplicacion-2)
 
