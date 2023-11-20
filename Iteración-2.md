@@ -93,6 +93,5 @@ https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iter
 * Se revisan puntos a mejorar para los diagramas de arquitectura, componentes y paquetes.
 * Se asignan responsables para realizar los diagramas antes del jueves para tener una retroalimentación de todo el equipo.
 * Corregimos el service adapter como primera tarea.
-* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/219240b7-3324-4b01-8533-87cb4b23187d)
 * Se realiza una reunión el jueves.
 * Se corrige la estrategia de pruebas.
