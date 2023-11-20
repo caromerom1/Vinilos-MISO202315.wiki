@@ -124,6 +124,12 @@ Semana 6: Funcionalidades 7 y 8.
 | Repositorio Album | Pruebas unitarias  |_Exitoso_|
 | Repositorio Coleccionista | Pruebas unitarias  |_Exitoso_|
 | Repositorio Artista | Pruebas unitarias  |_Exitoso_|
+
+### Profiling
+
+#### Motorola One Vision
+<img width="2032" alt="image" src="https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/97a2d2d5-9f37-44c0-a502-942f8c3620bb">
+
 ## 5. Funcionalidades y escenarios de prueba
 
 **Listar artistas:**
