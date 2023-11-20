@@ -141,14 +141,14 @@ Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde 
 * Ingresar a la aplicación, hacer click sobre botón invitado, hacer click al botón de menú y finalmente hacer click al botón coleccionistas. Al encontrar la lista de coleccionistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un coleccionista y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
 
 **Resultados de pruebas**
-| Funcionalidad  | Prueba| Resultado obtenido |Resultado esperado|
-| ------------- | ------------- |------------- | ------------- |
-|Listar artistas| Prueba de viewModel   ||   |
-| Listar artistas| Prueba e2e de caja negra con uiautomator   | |  |
-|Consultar la información detallada de un artista| Prueba de viewModel  | |   |
-| Consultar la información detallada de un artista|  Prueba e2e de caja negra con uiautomator   | | |
-|Listar coleccionistas| Prueba de viewModel   | |   |
-| Listar coleccionistas| Prueba e2e de caja negra con uiautomator   ||  |
-| Repositorio Album | Pruebas unitarias  ||  |
-| Repositorio Coleccionista | Pruebas unitarias  ||  |
-| Repositorio Artista | Pruebas unitarias  ||  |
+| Funcionalidad  | Prueba| Resultado obtenido |
+| ------------- | ------------- |------------- |
+|Listar artistas| Prueba de viewModel   |_Exitoso_|
+| Listar artistas| Prueba e2e de caja negra con uiautomator   | _Exitoso_|
+|Consultar la información detallada de un artista| Prueba de viewModel  |_Exitoso_ |
+| Consultar la información detallada de un artista|  Prueba e2e de caja negra con uiautomator   |_Exitoso_ |
+|Listar coleccionistas| Prueba de viewModel   |_Exitoso_ |
+| Listar coleccionistas| Prueba e2e de caja negra con uiautomator   |_Exitoso_|
+| Repositorio Album | Pruebas unitarias  |_Exitoso_|
+| Repositorio Coleccionista | Pruebas unitarias  |_Exitoso_|
+| Repositorio Artista | Pruebas unitarias  |_Exitoso_|
