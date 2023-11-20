@@ -18,6 +18,9 @@ En la documentación oficial de Android se nos dice que , se hace manejo del cac
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/b72c4655-dd87-4466-84d8-7b14ea77e19c)
 
 Esto nos permite tanto mostrar una pantalla de carga cuando se esta haciendo una petición , tanto como una pantalla de error en caso de que no se encuentre el recurso.
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/36ceb96a-88b4-4af0-b07f-11f1b2dd99d9)
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3dd757ac-06bb-4ec8-ae75-a6f0ff6c15ac)
+
 
 ## Diagrama de arquitectura
 > NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiServiceImpl y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
