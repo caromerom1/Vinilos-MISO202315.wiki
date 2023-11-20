@@ -36,6 +36,8 @@
 
 [Iteración 2](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Iteraci%C3%B3n-2)
 
+[Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Arquitectura-de-la-aplicacion-2)
+
 [Estrategia de pruebas](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteraci%C3%B3n-2)
 
 ## [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
