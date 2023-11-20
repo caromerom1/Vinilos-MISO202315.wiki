@@ -1,5 +1,8 @@
 ## Uso de microoptimizaciones
 
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/8f0d37cd-a0b2-4e77-9235-135e7661a14a)
+
+
 ## Evidencia de buenas practicas de consumo de memoria
 Para el catching de las imagenes utilizamos las bibliotecas que nos ofrece coil-kt .
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/590ef184-50fc-4581-9dc2-25d212f386ff)
