@@ -1,6 +1,6 @@
 ## Uso de microoptimizaciones
 
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/8f0d37cd-a0b2-4e77-9235-135e7661a14a)
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/a03d6a21-afe9-48e1-9c83-214349ceae42)
 
 
 ## Evidencia de buenas practicas de consumo de memoria
