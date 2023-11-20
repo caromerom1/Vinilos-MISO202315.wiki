@@ -71,10 +71,23 @@ En general el equipo se desempeño bien y funciono de manera muy autónoma, cons
 | [HU05](https://github.com/juanjice29/Vinilos-MISO202315/wiki/HU05-%E2%80%90-Consultar-el-listado-de-coleccionasitas) | Consultar listado de coleccionistas               |3|
 ### Estrategia de pruebas iteración 2
 https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteraci%C3%B3n-2
-## Bitácora
+## Bitácora Semana 5
 
 * Se realiza reunión de inicio de semana.
 * Con el equipo decidimos esperar la retroalimentación del primer sprint.
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3be48044-f446-4d2f-a681-da39a2616b93)
+* En base a la retroalimentación determinamos que nuestro punto debil fueron las pruebas e2e y de ui.
+* Nos comprometemos a investigar con tutores y documentación como podemos implementar mejor el service adapter y las pruebas.
+* Nos reunimos con un tutor para validar el funcionamiento correcto de un service adapter.
+* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/219240b7-3324-4b01-8533-87cb4b23187d)
+* Se realiza la coevaluación y autoevaluación.
+* Se realiza una reunión para realizar el texto correspondiente a la reflexión del sprint 1.
+* Se realiza el burn down chart.
+* Asignamos nuevas tareas en el project de github.
+
+## Bitácora Semana 6
+
+* Se realiza reunión de inicio de semana.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3be48044-f446-4d2f-a681-da39a2616b93)
 * En base a la retroalimentación determinamos que nuestro punto debil fueron las pruebas e2e y de ui.
 * Nos comprometemos a investigar con tutores y documentación como podemos implementar mejor el service adapter y las pruebas.
