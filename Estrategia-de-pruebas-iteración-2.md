@@ -146,6 +146,7 @@ Para este dispositivo, puede observarse que la aplicación no tiene un consumo d
 
 #### Oppo a54 (Android 13)
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/1c42665c-82ea-4e10-b6b7-577ba4e8e558)
+Por último, para este dispositivo, que es el que tiene mejores recursos, se puede evidenciar que la aplicación se ejecuta de manera fluida, los recursos se encuentran bastante holgados, a demás, en este podemos ver el apartado de la enería, la cual es bastante bajo y solo incrementa en los proesos de fetchig de datos, por lo que podemos concluir que la aplicación es optima viendo la diversidad de dispositivos y el comportamiento en estos.
 
 
 ## 5. Funcionalidades y escenarios de prueba
