@@ -134,8 +134,10 @@ Semana 6: Funcionalidades 7 y 8.
 
 De el presente dispositivo se puede evidenciar que los resultados de profiling obtenidos no son los más óptimos, debido a la versión del OS, la cual no permite extraer todas las estadisticas de los recursos, sin embargo, se puede ver que el consumo de procesamiento no supera el 50%
 y por el lado de la memoria, se evidencia un alto consumo por la limitación del recurso, pero, se debe tener en cuenta que por la ejecuciuón del profiling, esta aumenta aún más.
+
 #### Honor 8X (Andorid 10)
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/96203082-e731-4158-a5a3-453c48c25774)
+Para este dispositivo, se puede evidenciar que el recurso de procesamiento se encuentra mas holgado, en este no hay una alta exigencia, sin embargo, por el lado de la memoria, si hay un alto consumo, que se genera principalmente por el profiling, esto se deduce, debido a que cuando se ejecuta la aplicacón si ente funciona de manera más fluida.
 
 #### Motorola One Vision (Android 11)
 <img width="2032" alt="image" src="https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/97a2d2d5-9f37-44c0-a502-942f8c3620bb">
