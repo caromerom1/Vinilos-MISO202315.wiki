@@ -90,9 +90,9 @@ https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iter
 * Se realiza reunión de inicio de semana.
 * Revisamos la retroalimentación recibida por el tutor.
 * Se decide mejorar los diagramas de arquitectura, componentes y paquetes.
+* Se revisan puntos a mejorar para los diagramas de arquitectura, componentes y paquetes.
+* Se asignan responsables para realizar los diagramas antes del jueves para tener una retroalimentación de todo el equipo.
 * Corregimos el service adapter como primera tarea.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/219240b7-3324-4b01-8533-87cb4b23187d)
-* Se realiza la coevaluación y autoevaluación.
-* Se realiza una reunión para realizar el texto correspondiente a la reflexión del sprint 1.
-* Se realiza el burn down chart.
-* Asignamos nuevas tareas en el project de github.
+* Se realiza una reunión el jueves.
+* Se corrige la estrategia de pruebas.
