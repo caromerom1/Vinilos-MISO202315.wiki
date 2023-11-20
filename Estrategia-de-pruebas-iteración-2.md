@@ -133,7 +133,7 @@ Semana 6: Funcionalidades 7 y 8.
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/c99ca73c-a0c4-476d-a4c1-46aa11106a07)
 
 De el presente dispositivo se puede evidenciar que los resultados de profiling obtenidos no son los más óptimos, debido a la versión del OS, la cual no permite extraer todas las estadisticas de los recursos, sin embargo, se puede ver que el consumo de procesamiento no supera el 50%
-
+y por el lado de la memoria, se evidencia un alto consumo por la limitación del recurso, pero, se debe tener en cuenta que por la ejecuciuón del profiling, esta aumenta aún más.
 #### Honor 8X (Andorid 10)
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/96203082-e731-4158-a5a3-453c48c25774)
 
