@@ -1,5 +1,5 @@
 ## Diagrama de arquitectura
-> NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiService y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
+> NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiServiceImpl y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/9ad6390a-e074-4ae6-962b-4b607725945c)
 
 
