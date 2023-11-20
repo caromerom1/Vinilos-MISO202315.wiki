@@ -142,6 +142,8 @@ Para este dispositivo, se puede evidenciar que el recurso de procesamiento se en
 #### Motorola One Vision (Android 11)
 <img width="2032" alt="image" src="https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/97a2d2d5-9f37-44c0-a502-942f8c3620bb">
 
+Para este dispositivo, puede observarse que la aplicación no tiene un consumo de CPU muy elevado (no llega a superar el 20%). Sin embargo, respecto al primer dispositivo, se observa que se consume más memoria (tal vez por una limitante del otro dispositivo). Adicionalmente, se observan pocos picos de consumo de energía que se están dando cuando la aplicación está realizando fetch de los datos y renderizado de los mismos. Sin embargo, cuando está en standby, el consumo de energía es mínimo
+
 #### Oppo a54 (Android 13)
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/1c42665c-82ea-4e10-b6b7-577ba4e8e558)
 
