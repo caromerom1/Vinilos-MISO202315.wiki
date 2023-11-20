@@ -157,3 +157,6 @@ Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde 
 | Consultar la información detallada de un artista|  Prueba e2e de caja negra con uiautomator   | | |
 |Listar coleccionistas| Prueba de viewModel   | |   |
 | Listar coleccionistas| Prueba e2e de caja negra con uiautomator   ||  |
+| Repositorio Album | Pruebas unitarias  ||  |
+| Repositorio Coleccionista | Pruebas unitarias  ||  |
+| Repositorio Artista | Pruebas unitarias  ||  |
