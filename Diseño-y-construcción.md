@@ -34,8 +34,6 @@ Esto nos permite tanto mostrar una pantalla de carga cuando se esta haciendo una
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/36ceb96a-88b4-4af0-b07f-11f1b2dd99d9)
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3dd757ac-06bb-4ec8-ae75-a6f0ff6c15ac)
 
-## Diagrama de arquitectura
-
 ## Diagrama de paquetes
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/33eb5a2c-506d-44ba-9632-6d3fd5c830ad)
 
