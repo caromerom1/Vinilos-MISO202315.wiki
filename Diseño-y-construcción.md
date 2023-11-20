@@ -37,6 +37,7 @@ Esto nos permite tanto mostrar una pantalla de carga cuando se esta haciendo una
 ## Diagrama de arquitectura
 
 ## Diagrama de paquetes
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/78200112-2566-40b0-b781-81e8d8940ef2)
 
 ## Diagrama de Componentes
 > NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiServiceImpl y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
