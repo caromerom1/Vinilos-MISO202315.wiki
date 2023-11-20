@@ -28,7 +28,7 @@
 
 [Estrategia de pruebas ](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas)
 
-[Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Arquitectura-de-la-aplicacion)
+[Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Dise%C3%B1o-y-construcci%C3%B3n)
 
 [Flujo de trabajo](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Flujo-de-trabajo)
 
