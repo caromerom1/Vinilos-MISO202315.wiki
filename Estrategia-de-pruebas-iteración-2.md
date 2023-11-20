@@ -21,14 +21,6 @@ Vinilos es una aplicación para personas que quieran consultar información en g
 * Agregar un premio a un artista.
 * Agregar un álbum a un artista.
 
-## 1.5. Diagrama de arquitectura
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/88cbc156-4572-40da-8473-ef5391e0dbee)
-## 1.6. Diagrama de contexto
-![Diagrama sin título (8)](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/9f39f72c-4d59-4f58-9380-a50ae2202b98)
-## 1.7. Modelo de datos
-![ConceptualModel](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/4fa4fa3c-2000-4713-b995-ecea6690701c)
-## 1.8. Modelo de GUI
-![Diagrama sin título (1)](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/6a333c41-1aef-4e4a-afbe-180cd0d0c581)
 # 2. Contexto de la estrategia de pruebas
 ## 2.1. Objetivos
 * Garantizar la conectividad entre componentes: Identificar los problemas que se presentan cuando varios componentes interactúan.
