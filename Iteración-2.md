@@ -88,10 +88,9 @@ https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iter
 ## Bitácora Semana 6
 
 * Se realiza reunión de inicio de semana.
-* ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/3be48044-f446-4d2f-a681-da39a2616b93)
-* En base a la retroalimentación determinamos que nuestro punto debil fueron las pruebas e2e y de ui.
-* Nos comprometemos a investigar con tutores y documentación como podemos implementar mejor el service adapter y las pruebas.
-* Nos reunimos con un tutor para validar el funcionamiento correcto de un service adapter.
+* Revisamos la retroalimentación recibida por el tutor.
+* Se decide mejorar los diagramas de arquitectura, componentes y paquetes.
+* Corregimos el service adapter como primera tarea.
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/219240b7-3324-4b01-8533-87cb4b23187d)
 * Se realiza la coevaluación y autoevaluación.
 * Se realiza una reunión para realizar el texto correspondiente a la reflexión del sprint 1.
