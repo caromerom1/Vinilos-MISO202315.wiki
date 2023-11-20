@@ -1,13 +1,3 @@
-## Diagrama de arquitectura
-> NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiServiceImpl y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
-Url de Draw.io https://drive.google.com/file/d/1RvCFzWjVyPyBKlQugZ1hkrJW5Z_GdfD2/view?usp=sharing
-
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/9ad6390a-e074-4ae6-962b-4b607725945c)
-
-## Diagrama de contexto
-
-![Diagrama de contexto](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/9f39f72c-4d59-4f58-9380-a50ae2202b98)
-
 ## Evidencia de buenas practicas de consumo de memoria
 Para el catching de las imagenes utilizamos las bibliotecas que nos ofrece coil-kt .
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/590ef184-50fc-4581-9dc2-25d212f386ff)
@@ -33,6 +23,15 @@ Esto nos permite tanto mostrar una pantalla de carga cuando se esta haciendo una
 * ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/f390c8bd-0e4c-4866-8fe2-0b4c7f721fd9)
 
 
+## Diagrama de arquitectura
+> NOTA: Se añaden las clases para desacoplar el Servicio de la libreria retrofit para ello crean las clases VinylsApiServiceImpl y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
+Url de Draw.io https://drive.google.com/file/d/1RvCFzWjVyPyBKlQugZ1hkrJW5Z_GdfD2/view?usp=sharing
+
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/9ad6390a-e074-4ae6-962b-4b607725945c)
+
+## Diagrama de contexto
+
+![Diagrama de contexto](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/9f39f72c-4d59-4f58-9380-a50ae2202b98)
 
 
 ## Modelo de datos
