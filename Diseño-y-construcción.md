@@ -12,8 +12,11 @@ Url de Draw.io https://drive.google.com/file/d/1RvCFzWjVyPyBKlQugZ1hkrJW5Z_GdfD2
 Para el catching de las imagenes utilizamos las bibliotecas que nos ofrece coil-kt .
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/590ef184-50fc-4581-9dc2-25d212f386ff)
 En cada imagen que cargamos en el aplicativo utilizamos el composable AsyncImage.
+
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/fa0858d9-4cfc-4b3d-8e19-ebe6ea4b093b)
+
 En la documentación oficial de Android se nos dice que , se hace manejo del cache para no cargar la imagen varias veces.
+
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/7900b5ee-bee5-4b8a-9a6f-8d78f32c5c9e)
 
 
