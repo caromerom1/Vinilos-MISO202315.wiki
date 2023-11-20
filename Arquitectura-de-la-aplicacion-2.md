@@ -1,6 +1,6 @@
 ## Diagrama de arquitectura
-> NOTA: Se reemplazó el service adapter por un Factory y un Singleton DefaultContainer ya que permite ejecutar mejor las pruebas proveyendo otro NetworkService al Repository.
-![Arquitectura_vinyls](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/5ca5148d-201a-4fe7-9657-d2c6c8a4137f)
+> NOTA: Se añaden las clases para desacoplar el Servicio y se crean las clases VinylsApiService y VinylsApiServiceAdapter, de acuerdo a la reunión con el tutor.
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/9ad6390a-e074-4ae6-962b-4b607725945c)
 
 
 
