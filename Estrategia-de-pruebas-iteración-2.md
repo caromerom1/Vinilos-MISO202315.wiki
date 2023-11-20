@@ -112,10 +112,18 @@ Semana 5: Funcionalidad 6.
 Semana 6: Funcionalidades 7 y 8.
 
 ## 4. Resultados
-Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde los paquetes androidTest y test.
-
-
-
+**Resultados de pruebas**
+| Funcionalidad  | Prueba| Resultado obtenido |
+| ------------- | ------------- |------------- |
+|Listar artistas| Prueba de viewModel   |_Exitoso_|
+| Listar artistas| Prueba e2e de caja negra con uiautomator   | _Exitoso_|
+|Consultar la información detallada de un artista| Prueba de viewModel  |_Exitoso_ |
+| Consultar la información detallada de un artista|  Prueba e2e de caja negra con uiautomator   |_Exitoso_ |
+|Listar coleccionistas| Prueba de viewModel   |_Exitoso_ |
+| Listar coleccionistas| Prueba e2e de caja negra con uiautomator   |_Exitoso_|
+| Repositorio Album | Pruebas unitarias  |_Exitoso_|
+| Repositorio Coleccionista | Pruebas unitarias  |_Exitoso_|
+| Repositorio Artista | Pruebas unitarias  |_Exitoso_|
 ## 5. Funcionalidades y escenarios de prueba
 
 **Listar artistas:**
@@ -139,16 +147,3 @@ Tener en cuenta que todos estos test son replicables y se pueden ejecutar desde 
 * Ingresar a la aplicación, hacer click sobre botón invitado para ver la lista de los coleccionistas.
 * Ingresar a la aplicación, hacer click sobre botón coleccionista, hacer click al botón de menú y finalmente hacer click al botón coleccionistas. Al encontrar la lista de coleccionistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un coleccionista y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
 * Ingresar a la aplicación, hacer click sobre botón invitado, hacer click al botón de menú y finalmente hacer click al botón coleccionistas. Al encontrar la lista de coleccionistas verificar que exista la imagen asociada y el nombre. Hacer click sobre un coleccionista y acceder a su detalle. Devolverse a la lista para verificar que todos los elementos poseen su imagen y nombre.
-
-**Resultados de pruebas**
-| Funcionalidad  | Prueba| Resultado obtenido |
-| ------------- | ------------- |------------- |
-|Listar artistas| Prueba de viewModel   |_Exitoso_|
-| Listar artistas| Prueba e2e de caja negra con uiautomator   | _Exitoso_|
-|Consultar la información detallada de un artista| Prueba de viewModel  |_Exitoso_ |
-| Consultar la información detallada de un artista|  Prueba e2e de caja negra con uiautomator   |_Exitoso_ |
-|Listar coleccionistas| Prueba de viewModel   |_Exitoso_ |
-| Listar coleccionistas| Prueba e2e de caja negra con uiautomator   |_Exitoso_|
-| Repositorio Album | Pruebas unitarias  |_Exitoso_|
-| Repositorio Coleccionista | Pruebas unitarias  |_Exitoso_|
-| Repositorio Artista | Pruebas unitarias  |_Exitoso_|
