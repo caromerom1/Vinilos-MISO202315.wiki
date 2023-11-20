@@ -11,6 +11,7 @@ Url de Draw.io https://drive.google.com/file/d/1RvCFzWjVyPyBKlQugZ1hkrJW5Z_GdfD2
 ## Evidencia de buenas practicas de consumo de memoria
 Para el catching de las imagenes utilizamos las bibliotecas que nos ofrece coil-kt .
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/590ef184-50fc-4581-9dc2-25d212f386ff)
+
 En cada imagen que cargamos en el aplicativo utilizamos el composable AsyncImage.
 
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/fa0858d9-4cfc-4b3d-8e19-ebe6ea4b093b)
