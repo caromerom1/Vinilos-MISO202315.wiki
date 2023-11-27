@@ -59,6 +59,8 @@ HU05-T6 |   |   |   |   |  |  1 | 1  |   |   |   |   |   |  | 2
 HU05-T7 |   |   |   |   |  |   |  1 | 1  |   |   |   |   |  | 2
 Ejecutar plan   de pruebas |   |   |   |   |   |   |   |   |   |   |   |  | 8| 8|
 Total Horas diarias | 2 | 4 | 6 | 4 | 6 | 4 | 2 | 2 | 4 | 2 | 6 | 6 | 8 | 56
+
 ### Burndown Chart
 
 Con los datos recopilados anteriormente podemos graficar el burndownchart el cual resume el objetivo de cumplir 56 horas en 14 días de trabajo.
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/6b6eb6e2-5b87-4cf9-9d82-b9ef118c7b50)
