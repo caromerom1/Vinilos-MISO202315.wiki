@@ -76,7 +76,7 @@ El equipo tuvo una mejora en términos de trabajo, debido a que se tenía más c
 | Seguir asegurando siempre la alta calidad del software que se entrega  | Elegir a un compañero que coordine a los miembros para que el trabajo sea mas ordenado.  |
 | Comunicarse claramente por los medios establecidos | Poner el tiempo real de uso para resolver una tarea, este tiempo real se debe registrar en el tablero de planeación. |
 
-## Bitácora Semana 6
+## Bitácora Semana 7
 
 * Se realiza reunión de inicio de semana.
 * Revisamos la planeación de la iteración # 3.
