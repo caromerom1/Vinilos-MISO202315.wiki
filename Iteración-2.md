@@ -25,7 +25,7 @@ HU02-T4 |   |   |   |   |   |   |   |   |   |   | 2 | 2 |   | 4
 HU02-T5 |   |   |   |   |   |   |   |   |   |   | 2 | 2 |   | 4
 HU02-T6 |   |   |   |   |   |   |   |   |   |   |   |   | 2 | 2
 Ejecutar plan   de pruebas |   |   |   |   |   |   |   |   |   |   |   |  | 4| 4|
-Total Horas diarias | 2 | 5 | 5 | 5 | 5 | 5 | 3 | 2 | 4 | 4 | 6 | 4 | 6 | 56
+Total Horas diarias | 2 | 5 | 5 | 5 | 5 | 5 | 3 | 2 | 4 | 4 | 6 | 4 | 4 | 56
 
 **Grafico real de horas requeridas para completar cada tarea diariamente**
 
