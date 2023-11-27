@@ -42,4 +42,4 @@
 
 ## [Sprint 3](https://github.com/juanjice29/Vinilos-MISO202315/wiki/Sprint-3)
 
-[Retrospectiva Sprint 2](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Sprint-2)
+[Retrospectiva Sprint 2](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Retrospectiva-Sprint-2)
