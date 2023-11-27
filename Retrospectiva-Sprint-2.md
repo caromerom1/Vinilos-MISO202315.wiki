@@ -32,7 +32,7 @@ HU05-T5 |   |   |   |   |  1 | 2  |   |   |   |   |  |  |   | 3
 HU05-T6 |   |   |   |   |  |  1 | 2  |   |   |   |   |   |  | 3
 HU05-T7 |   |   |   |   |  |   |  1 | 1  |   |   |   |   |  | 2
 Ejecutar plan   de pruebas |   |   |   |   |   |   |   |   |   |   |   |  | 3| 3|
-Total Horas diarias | 2 | 4 | 8 | 7 | 6 | 5 | 3 | 3 | 3 | 3 | 7 | 6 | 3 | 56
+Total Horas diarias | 2 | 4 | 8 | 6 | 5 | 5 | 3 | 3 | 2 | 3 | 7 | 5 | 3 | 56
 
 **Grafico real de horas requeridas para completar cada tarea diariamente**
 
