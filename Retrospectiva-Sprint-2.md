@@ -64,3 +64,15 @@ Total Horas diarias | 2 | 4 | 6 | 4 | 6 | 4 | 2 | 2 | 4 | 2 | 6 | 6 | 8 | 56
 
 Con los datos recopilados anteriormente podemos graficar el burndownchart el cual resume el objetivo de cumplir 56 horas en 14 días de trabajo.
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124009521/6b6eb6e2-5b87-4cf9-9d82-b9ef118c7b50)
+
+### Texto retrospectivo.
+El equipo tuvo una mejora en términos de trabajo, debido a que se tenía más claro todo lo que se debía implementar en el plan de pruebas. Consideramos que hicimos un buen trabajo en términos de arquitectura e implementación de las historias de usuario,. Haciendo esta retrospectiva nos dimos cuenta que nos falto llevar mejor el seguimiento de las horas reales que gastamos al completar cada tarea. Para este burndown chart tuvimos que hacer memoria del tiempo que invertimos en cada tarea, es por eso que a partir de este sprint vamos a empezar a registrar cuanto tiempo real gastamos al cerrar los issues. En general no hubieron inconvenientes con el equipo de trabajo y cada uno gestiono sus tareas de manera exitosa.
+
+### Ceremonia Sprint 2
+
+| **Compromisos** :   Aspectos a los cuales se comprometen todos los miembros del equipo. No requieren coordinar acciones sino la mera voluntad de los integrantes para cumplirlos.|  **Acciones de mejora** : Aspectos que el equipo decide mejorar. Para cada aspecto se establecen las acciones que se van a implementar en el siguiente sprint con el fin de lograr la mejora.|
+| ------------- | ------------- |
+| Toda decisión o duda que tenga cada miembro del equipo, debe ser socializada en el equipo.  | No asumir o dar por sentada una decisión sin ser compartida con los compañeros.  |
+| Seguir asegurando siempre la alta calidad del software que se entrega  | Elegir a un compañero que coordine a los miembros para que el trabajo sea mas ordenado.  |
+| Comunicarse claramente por los medios establecidos | Poner el tiempo real de uso para resolver una tarea, este tiempo real se debe registrar en el tablero de planeación. |
+
