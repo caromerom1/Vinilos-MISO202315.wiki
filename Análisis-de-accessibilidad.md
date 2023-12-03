@@ -1,5 +1,5 @@
-# Internacionalización (I18N)
+## Internacionalización (I18N)
 
-# Prueba de Accesibilidad con Accessibility Scanner
+## Prueba de Accesibilidad con Accessibility Scanner
 
-# Análisis estático con Android Studio
+## Análisis estático con Android Studio
