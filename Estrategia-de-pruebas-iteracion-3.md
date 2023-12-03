@@ -131,16 +131,22 @@ Semana 6: Funcionalidades 7 y 8.
 
 #### Samsung A3 2016 (Android 7.0)
 
-
-
-#### Honor 8X (Andorid 10)
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/617718d8-8b70-41de-80ef-8c2fb1a3ec8e)
 
 
 #### Motorola One Vision (Android 11)
 
 ![Profiling](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/23d96c2e-f3c9-45a8-ae98-c0e6c1af416a)
 
-#### Oppo a54 (Android 13)
+#### Oppo a54 (Android 11)
+
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/41a3f312-3978-4c00-ac0e-3cbf08b96691)
+
+
+### Vivo v21 (Android 12+1)
+
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/ee4cd40c-eec2-4809-aaeb-c3b6352a99e1)
+
 
 ## 5. Funcionalidades y escenarios de prueba
 
