@@ -18,3 +18,5 @@
 ## Prueba de Accesibilidad con Accessibility Scanner
 
 ## Análisis estático con Android Studio
+
+<img width="2032" alt="Static analysis" src="https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/f96051a6-ac3a-4ad1-bef2-fbedab312b03">
