@@ -1,5 +1,7 @@
 # Retrospectiva iteración 2
 
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/123905839/a02949ea-456c-431f-bc5a-7db7547775b2)
+
 ## Revisión Estimación
 
 ### Estimación de esfuerzo.
