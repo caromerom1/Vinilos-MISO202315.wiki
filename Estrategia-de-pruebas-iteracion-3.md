@@ -138,6 +138,8 @@ Semana 6: Funcionalidades 7 y 8.
 
 #### Motorola One Vision (Android 11)
 
+![Profiling](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/23d96c2e-f3c9-45a8-ae98-c0e6c1af416a)
+
 #### Oppo a54 (Android 13)
 
 ## 5. Funcionalidades y escenarios de prueba
