@@ -1,4 +1,13 @@
 ## Internacionalización (I18N)
+
+A continuación, se presentan algunas vistas en los diferentes idiomas que se trabajaron funcionando con la internacionalización de Android para los diferentes strings que se usan en la aplicación.
+
+> [!IMPORTANT]
+> Se usaron únicamente dos lenguajes. Español por defecto e Inglés
+
+> [!NOTE]
+> Para probar la i18n en un dispositivo, es necesario cambiar el lenguaje del sistema operativo y la aplicación cambiará el idioma automáticamente de la misma forma que lo hace Android.
+
 ![Home - en](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/4e4d2a4f-6121-402e-aee3-df58368f3ce5)
 
 ![Home](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/6193f8da-1147-4cb9-a1bf-2dba3c5dad29)
@@ -10,6 +19,9 @@
 ![Album Detail - en](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/aee76a43-f6f6-4afb-9cf3-52afb7534667)
 
 ![Album Detail](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/e0585659-ef69-4ce0-b976-526a081941b0)
+
+> [!NOTE]
+> Puede observarse que la información que se obtiene de la API conserva el idioma en que se ingresó, esto no se modifica puesto que es una fuente de datos externa a la aplicación.
 
 ![Create Album - en](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/9ae8f3d7-c63e-4fae-a579-b6011ce72e6a)
 
