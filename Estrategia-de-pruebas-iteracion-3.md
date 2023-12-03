@@ -28,7 +28,7 @@ Vinilos es una aplicación para personas que quieran consultar información en g
 * Definir e implementar un conjunto de pruebas unitarias: En los siguientes sprints, para garantizar que las funcionalidades core se encuentren desarrolladas correctamente, adicionalmente este conjunto de pruebas unitarias podrá ser utilizado para futuras iteraciones.
 
 ## 2.2. Duración de la iteración de pruebas
-6 semanas, de lunes a sábado **(24 de octubre del 2023 al 3 de noviembre del 2023)**
+6 semanas, de lunes a sábado **(24 de octubre del 2023 al 3 de diciembre del 2023)**
 8 horas de trabajo semanales por ingeniero.
 
 ## 2.3. TNT (Técnicas, Niveles y Tipos) de pruebas:
@@ -130,24 +130,15 @@ Semana 6: Funcionalidades 7 y 8.
 
 
 #### Samsung A3 2016 (Android 7.0)
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/c99ca73c-a0c4-476d-a4c1-46aa11106a07)
 
-De el presente dispositivo se puede evidenciar que los resultados de profiling obtenidos no son los más óptimos, debido a la versión del OS, la cual no permite extraer todas las estadisticas de los recursos, sin embargo, se puede ver que el consumo de procesamiento no supera el 50%
-y por el lado de la memoria, se evidencia un alto consumo por la limitación del recurso, pero, se debe tener en cuenta que por la ejecuciuón del profiling, esta aumenta aún más.
+
 
 #### Honor 8X (Andorid 10)
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/96203082-e731-4158-a5a3-453c48c25774)
-Para este dispositivo, se puede evidenciar que el recurso de procesamiento se encuentra mas holgado, en este no hay una alta exigencia, sin embargo, por el lado de la memoria, si hay un alto consumo, que se genera principalmente por el profiling, esto se deduce, debido a que cuando se ejecuta la aplicacón si ente funciona de manera más fluida.
+
 
 #### Motorola One Vision (Android 11)
-<img width="2032" alt="image" src="https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/97a2d2d5-9f37-44c0-a502-942f8c3620bb">
-
-Para este dispositivo, puede observarse que la aplicación no tiene un consumo de CPU muy elevado (no llega a superar el 20%). Sin embargo, respecto al primer dispositivo, se observa que se consume más memoria (tal vez por una limitante del otro dispositivo). Adicionalmente, se observan pocos picos de consumo de energía que se están dando cuando la aplicación está realizando fetch de los datos y renderizado de los mismos. Sin embargo, cuando está en standby, el consumo de energía es mínimo
 
 #### Oppo a54 (Android 13)
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/1c42665c-82ea-4e10-b6b7-577ba4e8e558)
-Por último, para este dispositivo, que es el que tiene mejores recursos, se puede evidenciar que la aplicación se ejecuta de manera fluida, los recursos se encuentran bastante holgados, a demás, en este podemos ver el apartado de la enería, la cual es bastante bajo y solo incrementa en los proesos de fetchig de datos, por lo que podemos concluir que la aplicación es optima viendo la diversidad de dispositivos y el comportamiento en estos.
-
 
 ## 5. Funcionalidades y escenarios de prueba
 
