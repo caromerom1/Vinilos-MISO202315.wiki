@@ -131,7 +131,7 @@ Semana 6: Funcionalidades 7 y 8.
 
 #### Samsung A3 2016 (Android 7.0)
 
-![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/617718d8-8b70-41de-80ef-8c2fb1a3ec8e)
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/7613856d-7129-4b94-a7af-1049d3ce7cf5)
 
 
 #### Motorola One Vision (Android 11)
