@@ -131,7 +131,15 @@ Semana 6: Funcionalidades 7 y 8.
 
 #### Samsung A3 2016 (Android 7.0)
 
+### Profiling Iteración 2
+
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/bce48a17-8109-4ab0-bfb6-cbea5c94ec08)
+
+### Profiling Iteración 3
+
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/7613856d-7129-4b94-a7af-1049d3ce7cf5)
+
+Realizando una comparación del profiling de esta iteración, se puede observar que la aplicación consumió más memoria, esto, debido a que se realizó la prueba incluyendo las funcionalidades desarrolladas en esta iteración. Es por esto que si se compara con el perfilamiento de la iteración pasada, se duplica el uso de memoria, mientras que el procesamiento se mantuvo inferior al 50% de la capacidad del dispositivo, y con picos eventuales que se producen durante el fetching de datos y el renderizado de listas. En este dispositivo en particular, se puede evidenciar que no es posible capturar las obturaciones en la pantalla, debido a que la versión del OS no es compatible con esa caracteristica a la hora de realizar la depuración.
 
 
 #### Motorola One Vision (Android 11)
@@ -144,14 +152,28 @@ Semana 6: Funcionalidades 7 y 8.
 
 ![Profiling - Iteración 3](https://github.com/caromerom1/Vinilos-MISO202315/assets/123770672/23d96c2e-f3c9-45a8-ae98-c0e6c1af416a)
 
+Realizando la comparación entre los perfilamientos de la segunda y la tercera iteración, encontramos que en esta ultima iteración se aumentó 
+considerablemente el uso de memoria, sin embargo, puede observarse que el incremento es progresivo. Esto se debe principalmente a que se están renderizando más imágenes ya que existen mas registros en la API y por ende hay que renderizar más imágenes. Adicionalmente, la libreria que se usa para el renderizado de las imágenes asíncronas (Coil), realiza caché de estas y este se guarda en la memoria del dispositivo.
+
+
 #### Oppo a54 (Android 11)
+
+### Profiling Iteración 2
+
+![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/61c74243-314b-4eab-81b8-d915cb47b802)
+
+### Profiling Iteración 3
 
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/41a3f312-3978-4c00-ac0e-3cbf08b96691)
 
 
-### Vivo v21 (Android 12+1)
+Realizando la comparación entre los perfilamientos de la iteración 2 y la iteración 3, podemos encontrar que hubo una variación curioza en el uso de la memoria, algo muy similar a lo que sucedió con el dispositivo anterior, en este dispositivo tambien tenemos un uso elevado de memoria, sim embargo, para esta iteración donde se implementaron las 8 funcionalidades completas, se hace un uso más exigente del fetching de datos, y a su ves una mayor renderización de elementos, ya que se ingresaron más registros a la base de datos de la aplicación.
+
+### Vivo v21 (Android 13)
 
 ![image](https://github.com/caromerom1/Vinilos-MISO202315/assets/124220935/ee4cd40c-eec2-4809-aaeb-c3b6352a99e1)
+
+Por último, tenemos este dispositivo, el cual es nuevo para esta iteración en el cual se realizó el profiling, y se encontró un uso de memoria mas constante, sin embargo, poco a poco va aumentando, esto es algo que se ve en los dispositivos anteriores, y sucede por el fetching y renderizado de los elementos. por otro lado, la cpu se ve realmente holgada, y tiene ciertos picos que no superan ni el 40% de uso.
 
 
 ## 5. Funcionalidades y escenarios de prueba
