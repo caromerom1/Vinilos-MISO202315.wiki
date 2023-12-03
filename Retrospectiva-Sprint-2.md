@@ -84,3 +84,13 @@ El equipo tuvo una mejora en términos de trabajo, debido a que se tenía más c
 * Se revisan puntos a mejorar para los diagramas de arquitectura, componentes y paquetes.
 * Se realiza una reunión el jueves.
 * Se corrige la estrategia de pruebas.
+
+
+## Bitácora Semana 8
+
+* Se realiza reunión al inicio de semana.
+* Revisamos la entrega y los criterios de aceptación de la entrega para repartir el trabajo faltante y realizar una buena entrega.
+* Se decide repartir las responsabilidades de las tareas para que sea equitativo y todos logren participar equitativamente.
+* Se revisan puntos a mejorar para los diagramas de arquitectura, componentes y paquetes.
+* Se realiza una reunión el viernes.
+* Se corrigen las pruebas realizadas en la iteración anterior y se logra entregar la aplicación completamente funcional.
