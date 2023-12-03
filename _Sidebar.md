@@ -48,4 +48,4 @@
 
 [Arquitectura y diseño de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Diseño-y-construccion-4)
 
-[Estrategia de pruebas](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteracion-3
+[Estrategia de pruebas](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteracion-3)
