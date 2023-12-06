@@ -46,6 +46,8 @@
 
 [Análisis de accesibilidad](https://github.com/caromerom1/Vinilos-MISO202315/wiki/An%C3%A1lisis-de-accessibilidad)
 
-[Arquitectura y diseño de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Diseño-y-construccion-4)
+[Arquitectura de la aplicación](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Diseño-y-construccion-4)
+
+[Buenas prácticas de desarrollo y prácticas para evitar ANRs](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Dise%C3%B1o-y-construcci%C3%B3n)
 
 [Estrategia de pruebas](https://github.com/caromerom1/Vinilos-MISO202315/wiki/Estrategia-de-pruebas-iteracion-3)
